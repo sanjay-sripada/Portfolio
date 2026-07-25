@@ -1,8 +1,8 @@
 {
   "name": "Sanjay Sripada",
   "short_name": "Sanjay",
-  "description": "Senior Software Engineer portfolio — backend, APIs, and cloud.",
-  "start_url": ".",
+  "description": "Senior Software Engineer portfolio — backend, APIs, cloud, and AI products.",
+  "start_url": "https://sanjay-sripada.vercel.app/",
   "display": "standalone",
   "background_color": "#E8EEF3",
   "theme_color": "#0B6E8A",

@@ -689,6 +689,15 @@ p {
   font-size: 0.9rem;
 }
 
+.site-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
 /* Motion */
 .reveal {
   opacity: 0;

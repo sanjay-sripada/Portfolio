@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanjay-sripada.vercel.app/sitemap.xml
