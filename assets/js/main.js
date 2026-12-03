@@ -82,4 +82,27 @@
 
     targets.forEach((el) => observer.observe(el));
   }
+
+  const tilt = document.querySelector("[data-tilt]");
+  const stage = tilt?.querySelector(".hero-stage");
+  if (tilt && stage && !motionQuery.matches) {
+    const max = 8;
+    let frame = 0;
+
+    const setTilt = (x, y) => {
+      if (frame) cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        stage.style.transform = `rotateX(${y}deg) rotateY(${x}deg)`;
+      });
+    };
+
+    tilt.addEventListener("pointermove", (event) => {
+      const rect = tilt.getBoundingClientRect();
+      const px = (event.clientX - rect.left) / rect.width;
+      const py = (event.clientY - rect.top) / rect.height;
+      setTilt((px - 0.5) * max * 2, (0.5 - py) * max * 2);
+    });
+
+    tilt.addEventListener("pointerleave", () => setTilt(0, 0));
+  }
 })();
