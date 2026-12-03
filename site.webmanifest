@@ -4,8 +4,8 @@
   "description": "Senior Software Engineer portfolio — backend, APIs, cloud, and AI products.",
   "start_url": "https://sanjay-sripada.vercel.app/",
   "display": "standalone",
-  "background_color": "#E8EEF3",
-  "theme_color": "#0B6E8A",
+  "background_color": "#F6F1E8",
+  "theme_color": "#143028",
   "icons": [
     {
       "src": "assets/img/android-chrome-192x192.png",

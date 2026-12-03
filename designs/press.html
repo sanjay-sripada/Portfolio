@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Press — Sanjay Sripada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f4efe6;
+      --paper-2: #ebe4d6;
+      --ink: #16130f;
+      --muted: #5e574c;
+      --line: #d8d0c2;
+      --accent: #c2410c;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .skip {
+      position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: var(--paper);
+      padding: 0.6rem 0.9rem; z-index: 20;
+    }
+    .skip:focus { top: 1rem; }
+    .wrap { width: min(var(--max), calc(100% - 2.5rem)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid transparent;
+    }
+    header.scrolled { border-bottom-color: var(--line); }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 4.25rem; gap: 1rem;
+    }
+    .mark {
+      font-family: "Instrument Serif", serif;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+    .mark em { font-style: italic; color: var(--accent); }
+    nav { display: flex; gap: 1.35rem; font-size: 0.92rem; }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--ink); }
+    .menu {
+      display: none; background: none; border: 0; width: 2.5rem; height: 2.5rem; padding: 0; cursor: pointer;
+    }
+    .menu span, .menu span:before, .menu span:after {
+      display: block; height: 1.5px; background: var(--ink); position: relative;
+    }
+    .menu span:before, .menu span:after {
+      content: ""; position: absolute; left: 0; right: 0;
+    }
+    .menu span:before { top: -6px; }
+    .menu span:after { top: 6px; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5rem;
+      align-items: end;
+      padding: 3.5rem 0 2.5rem;
+    }
+    .kicker {
+      margin: 0 0 1.25rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    h1 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-weight: 400;
+      font-size: clamp(4.4rem, 9vw, 7.6rem);
+      line-height: 0.86;
+      letter-spacing: -0.035em;
+    }
+    h1 span { display: block; font-style: italic; }
+    .lead {
+      max-width: 36rem;
+      margin: 1.6rem 0 0;
+      font-size: 1.2rem;
+      color: var(--muted);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.8rem; }
+    .btn {
+      display: inline-flex; align-items: center; min-height: 2.8rem; padding: 0 1.1rem;
+      border: 1px solid var(--ink); font-size: 0.95rem;
+    }
+    .btn.solid { background: var(--ink); color: var(--paper); }
+    .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .frame { background: var(--paper-2); }
+    .crop { overflow: hidden; aspect-ratio: 4 / 5; }
+    .crop img {
+      width: 145%; height: 100%; max-width: none; margin-left: -22%;
+      object-fit: cover; object-position: center 12%;
+    }
+    .caption {
+      display: flex; justify-content: space-between; gap: 1rem;
+      padding: 0.7rem 0 0; font-size: 0.82rem; color: var(--muted);
+    }
+    .metrics {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .metrics div { padding: 1.35rem 1rem 1.35rem 0; }
+    .metrics div + div { border-left: 1px solid var(--line); padding-left: 1.25rem; }
+    .metrics strong {
+      display: block; font-family: "Instrument Serif", serif;
+      font-size: 2rem; font-weight: 400; letter-spacing: -0.03em;
+    }
+    .metrics span { color: var(--muted); font-size: 0.92rem; }
+    section { padding: 5.5rem 0; }
+    .eyebrow {
+      margin: 0 0 0.8rem; font-size: 0.78rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    h2 {
+      margin: 0 0 1.5rem;
+      font-family: "Instrument Serif", serif;
+      font-weight: 400;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      letter-spacing: -0.03em;
+      line-height: 1.02;
+      max-width: 16ch;
+    }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .about-grid p { margin: 0; color: var(--muted); }
+    .about-grid a { color: var(--ink); border-bottom: 1px solid var(--accent); }
+    .job {
+      display: grid; grid-template-columns: 11rem 1fr;
+      gap: 1.5rem; padding: 1.7rem 0;
+      border-top: 1px solid var(--line);
+    }
+    .when { color: var(--muted); font-size: 0.92rem; padding-top: 0.25rem; }
+    .job h3 { margin: 0 0 0.35rem; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+    .job h3 span { display: block; font-weight: 400; color: var(--muted); font-size: 0.95rem; margin-top: 0.15rem; }
+    .job ul { margin: 0.8rem 0 0; padding: 0; list-style: none; color: var(--muted); }
+    .job li { padding-left: 1rem; position: relative; margin: 0.35rem 0; }
+    .job li:before { content: ""; width: 0.35rem; height: 1px; background: var(--accent); position: absolute; left: 0; top: 0.7rem; }
+    .edu { margin-top: 1.5rem; color: var(--muted); }
+    .edu strong { color: var(--ink); }
+    .row {
+      display: grid; grid-template-columns: 4.5rem 1fr auto;
+      gap: 1rem; align-items: start;
+      padding: 1.45rem 0; border-top: 1px solid var(--line);
+    }
+    .row:hover { background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--paper-2) 70%, transparent)); }
+    .idx {
+      font-family: "Instrument Serif", serif; font-style: italic;
+      font-size: 1.6rem; color: var(--accent); line-height: 1;
+    }
+    .row h3 { margin: 0; font-size: 1.45rem; letter-spacing: -0.03em; }
+    .tag { margin: 0.15rem 0 0.45rem; color: var(--muted); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .row p { margin: 0; color: var(--muted); max-width: 62ch; }
+    .stack { margin-top: 0.55rem !important; font-size: 0.86rem; }
+    .links { display: flex; gap: 0.9rem; padding-top: 0.2rem; white-space: nowrap; }
+    .links a { border-bottom: 1px solid var(--ink); font-size: 0.92rem; }
+    .links a:hover { color: var(--accent); border-color: var(--accent); }
+    .more { margin-top: 2rem; }
+    .more h3 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 1.6rem; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--line); }
+    .skills div { padding: 1.3rem 1.5rem 1.3rem 0; border-bottom: 1px solid var(--line); }
+    .skills div:nth-child(odd) { padding-right: 2rem; border-right: 1px solid var(--line); }
+    .skills div:nth-child(even) { padding-left: 1.5rem; }
+    .skills h3 { margin: 0 0 0.3rem; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .skills p { margin: 0; }
+    .contact h2 { max-width: 14ch; font-size: clamp(3rem, 6vw, 5rem); }
+    .contact-lead { max-width: 40rem; color: var(--muted); font-size: 1.15rem; }
+    .contact-row { display: flex; flex-wrap: wrap; gap: 1.25rem 2rem; margin-top: 1.5rem; font-size: 1.05rem; }
+    .contact-row a { border-bottom: 1px solid var(--ink); }
+    .contact-row a:hover { color: var(--accent); border-color: var(--accent); }
+    footer {
+      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+      padding: 1.4rem 0 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem;
+    }
+    .back { color: var(--accent); }
+    @media (max-width: 860px) {
+      .menu { display: grid; place-items: center; }
+      nav {
+        display: none; position: absolute; left: 0; right: 0; top: 100%;
+        flex-direction: column; gap: 0; background: var(--paper);
+        border-bottom: 1px solid var(--line); padding: 0.4rem 1.25rem 1rem;
+      }
+      nav.open { display: flex; }
+      nav a { padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+      .hero, .about-grid, .job, .metrics, .skills { grid-template-columns: 1fr; }
+      .metrics div + div, .skills div:nth-child(odd) { border-left: 0; border-right: 0; padding-left: 0; }
+      .skills div:nth-child(even) { padding-left: 0; }
+      .row { grid-template-columns: 3rem 1fr; }
+      .links { grid-column: 2; }
+      h1 { font-size: clamp(3.6rem, 16vw, 5rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="mark" href="#top">Sanjay <em>Sripada</em></a>
+      <button class="menu" type="button" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap hero" id="top">
+      <div>
+        <p class="kicker">Senior Software Engineer · Hyderabad</p>
+        <h1>Sanjay <span>Sripada</span></h1>
+        <p class="lead">I design and ship reliable backends, APIs, and AI-powered products with Node.js, TypeScript, and AWS.</p>
+        <div class="actions">
+          <a class="btn solid" href="#work">See the work</a>
+          <a class="btn" href="../sanjaysripada.pdf" download="Sanjay_Sripada_Resume.pdf">Resume</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+      <figure class="frame" style="margin:0">
+        <div class="crop">
+          <img src="../assets/img/profile.png" alt="Portrait of Sanjay Sripada" width="800" height="1000">
+        </div>
+        <figcaption class="caption"><span>Open to senior roles</span><span>7+ years shipping</span></figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="metrics" aria-label="Highlights">
+        <div><strong>7+</strong><span>years shipping software</span></div>
+        <div><strong>14</strong><span>markets opened by localization</span></div>
+        <div><strong>40%</strong><span>faster APIs at Prezent</span></div>
+        <div><strong>09</strong><span>products in the selected work</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <p class="eyebrow">About</p>
+        <h2>Systems that stay fast, clear, and dependable.</h2>
+        <div class="about-grid">
+          <p>I’m a Senior Software Engineer focused on backend architecture, API design, and cloud infrastructure. I turn product needs into services that scale — across SaaS, CMS platforms, WebAR, and AI apps.</p>
+          <p>Lately I’ve shipped end-to-end products — <a href="https://noterai.vercel.app/" target="_blank" rel="noopener noreferrer">Notera AI</a>, <a href="https://cbos-web.vercel.app/" target="_blank" rel="noopener noreferrer">Lumus</a>, <a href="https://voxlud.vercel.app/" target="_blank" rel="noopener noreferrer">Voxlud</a>, <a href="https://speak-race.vercel.app/" target="_blank" rel="noopener noreferrer">SpeakRace</a>, <a href="https://github.com/sanjay-sripada/forge" target="_blank" rel="noopener noreferrer">Forge</a>, <a href="https://airx-beta.vercel.app/" target="_blank" rel="noopener noreferrer">AIRX</a>, and <a href="https://mvp-three-dun.vercel.app/" target="_blank" rel="noopener noreferrer">Noema</a> — while building serverless backends at Prezent AI. Earlier work includes CMS microservices at Ksolves and WebAR at Immersion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <p class="eyebrow">Experience</p>
+        <h2>Where the software shipped.</h2>
+        <article class="job">
+          <div class="when">Dec 2024 – Present</div>
+          <div>
+            <h3>Senior Software Engineer <span>Prezent AI · Remote</span></h3>
+            <ul>
+              <li>Built scalable serverless backends with Node.js and AWS Lambda for customer-facing products and internal admin tools.</li>
+              <li>Optimized PostgreSQL queries on large datasets and reduced API response times by up to 40%.</li>
+              <li>Designed and integrated REST APIs powering front-end experiences and internal dashboards.</li>
+              <li>Integrated Notion API into Auto Generator to create presentations automatically from Notion pages.</li>
+              <li>Added CloudWatch monitoring, logging, and unit tests to improve observability and CI reliability.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Sep 2021 – Oct 2024</div>
+          <div>
+            <h3>Software Engineer <span>Ksolves India · Remote</span></h3>
+            <ul>
+              <li>Built CMS microservice APIs with Express.js, TypeScript, PostgreSQL, and AWS for reliable data handling at scale.</li>
+              <li>Automated data migration with JavaScript scripts, reducing manual importing by 80%.</li>
+              <li>Built localization tooling that opened the product to 14 new geographic markets.</li>
+              <li>Streamlined patch creation with automation scripts, cutting engineering time on patches by 20%.</li>
+              <li>Onboarded 30+ customers across diverse environments with cross-functional teams.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Jul 2019 – Sep 2021</div>
+          <div>
+            <h3>Software Engineer <span>Immersion Software Labs · Bangalore</span></h3>
+            <ul>
+              <li>Designed REST APIs for CRUD operations with Node.js and Express.js.</li>
+              <li>Created dynamic AR templates with JavaScript and A-Frame for immersive cross-device experiences.</li>
+              <li>Secured APIs with JWT and SHA-256 authentication and authorization.</li>
+              <li>Integrated Amazon Polly for personalized voice interactions in AR apps.</li>
+              <li>Integrated Stripe for secure payment processing in web applications.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Jan 2019 – Apr 2019</div>
+          <div>
+            <h3>Backend Engineer Intern <span>Immersion Software Labs · Bangalore</span></h3>
+            <ul>
+              <li>Built a web-based AR application with multi-device 3D model support using ARCore, 8th Wall, A-Frame, AR.js, and WebAR.</li>
+              <li>Supported full-stack Node.js / Express.js apps delivering interactive AR experiences.</li>
+            </ul>
+          </div>
+        </article>
+        <p class="edu"><strong>B.Tech, Information Technology — 75%</strong> · Kakatiya Institute of Technology and Science · 2015–2019</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <p class="eyebrow">Selected work</p>
+        <h2>Products built and shipped.</h2>
+        <article class="row">
+          <div class="idx">01</div>
+          <div>
+            <p class="tag">Video learning</p>
+            <h3>Notera AI</h3>
+            <p>Turn watching into knowing — import YouTube videos, pull transcripts, and generate structured study notes with chapters, key concepts, and searchable knowledge.</p>
+            <p class="stack">Next.js · Prisma · PostgreSQL · OpenAI · Tailwind CSS · shadcn/ui</p>
+          </div>
+          <div class="links"><a href="https://noterai.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a></div>
+        </article>
+        <article class="row">
+          <div class="idx">02</div>
+          <div>
+            <p class="tag">AI knowledge</p>
+            <h3>Lumus</h3>
+            <p>Company intelligence layer — connect Slack, GitHub, Notion, and more. Search shared and personal knowledge, ask AI, get cited answers.</p>
+            <p class="stack">Next.js · TypeScript · PostgreSQL · Clerk · Supabase</p>
+          </div>
+          <div class="links"><a href="https://cbos-web.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a></div>
+        </article>
+        <article class="row">
+          <div class="idx">03</div>
+          <div>
+            <p class="tag">Prompt to play</p>
+            <h3>Voxlud</h3>
+            <p>Words into play — turn text prompts into playable browser games. Auth, gallery, share links, and 17 game types from Pong and Snake to Tetris and Reaction.</p>
+            <p class="stack">Next.js · TypeScript · Supabase · PostgreSQL · Tailwind CSS</p>
+          </div>
+          <div class="links">
+            <a href="https://voxlud.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            <a href="https://github.com/sanjay-sripada/voxlud" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="row">
+          <div class="idx">04</div>
+          <div>
+            <p class="tag">Speaking coach</p>
+            <h3>SpeakRace</h3>
+            <p>Read aloud with AI — the car moves as you match words. Built-in passages or uploads, phonetic matching, optional Whisper, and a speaking score with coach feedback.</p>
+            <p class="stack">Next.js · Web Speech API · OpenAI Whisper · Tailwind CSS</p>
+          </div>
+          <div class="links">
+            <a href="https://speak-race.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+            <a href="https://github.com/sanjay-sripada/SpeakRace" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+        <article class="row">
+          <div class="idx">05</div>
+          <div>
+            <p class="tag">AI engineering</p>
+            <h3>Forge</h3>
+            <p>Personal AI engineering engine — skills for plan, build, QA, browse, review, and ship. Headless Playwright browser daemon, local mission-control UI, eval CI, and domain packs.</p>
+            <p class="stack">Bun · Playwright · TypeScript · Cursor / Claude skills</p>
+          </div>
+          <div class="links"><a href="https://github.com/sanjay-sripada/forge" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        </article>
+        <article class="row">
+          <div class="idx">06</div>
+          <div>
+            <p class="tag">AR commerce</p>
+            <h3>AIRX</h3>
+            <p>See it. Experience it. Buy it. Product AR pages, QR codes, lead capture, and an AI assistant grounded in real specs.</p>
+            <p class="stack">Next.js · Supabase · Model Viewer · Groq / Gemini</p>
+          </div>
+          <div class="links"><a href="https://airx-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a></div>
+        </article>
+        <article class="row">
+          <div class="idx">07</div>
+          <div>
+            <p class="tag">Video RAG</p>
+            <h3>Noema</h3>
+            <p>Chat with any YouTube channel. Transcripts become a searchable knowledge base with timestamped, source-grounded answers.</p>
+            <p class="stack">Next.js · pgvector · OpenAI · Clerk · YouTube API</p>
+          </div>
+          <div class="links"><a href="https://mvp-three-dun.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a></div>
+        </article>
+        <div class="more">
+          <h3>Also shipped</h3>
+          <article class="row">
+            <div class="idx">08</div>
+            <div>
+              <h3>Augmented Reality Cards</h3>
+              <p>AR visiting cards with templates, social links, and QAR codes across devices — shipped at Immersion Software Labs.</p>
+              <p class="stack">JavaScript · A-Frame · WebAR</p>
+            </div>
+          </article>
+          <article class="row">
+            <div class="idx">09</div>
+            <div>
+              <h3>WebAR experiments</h3>
+              <p>Marker-based clothing AR, voice-controlled AR, and Overlie demos on GitHub Pages.</p>
+              <p class="stack">WebAR · JavaScript · A-Frame</p>
+            </div>
+            <div class="links">
+              <a href="https://github.com/sanjay-sripada/StepOne-AR" target="_blank" rel="noopener noreferrer">StepOne AR</a>
+              <a href="https://sanjay-sripada.github.io/Overlie/" target="_blank" rel="noopener noreferrer">Overlie</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <p class="eyebrow">Skills</p>
+        <h2>What the work is built with.</h2>
+        <div class="skills">
+          <div><h3>Languages</h3><p>TypeScript, JavaScript, Node.js, Express.js, Python</p></div>
+          <div><h3>Data</h3><p>PostgreSQL, MongoDB, Redis, pgvector, Supabase</p></div>
+          <div><h3>Cloud &amp; product</h3><p>AWS Lambda, Next.js, Clerk, Stripe, Docker, Vercel</p></div>
+          <div><h3>Focus</h3><p>APIs, microservices, RAG / AI apps, WebAR, observability</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s build something solid.</h2>
+        <p class="contact-lead">Open to full-time Senior Software Engineer roles. Based in Hyderabad — happy to talk about backends, AI products, or interesting ideas.</p>
+        <div class="actions">
+          <a class="btn solid" href="mailto:nani.sanjay02@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/sanjay-sripada/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/sanjay-sripada" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <div class="contact-row">
+          <a href="mailto:nani.sanjay02@gmail.com">nani.sanjay02@gmail.com</a>
+          <a href="tel:+918686100592">+91 86861 00592</a>
+          <a href="../sanjaysripada.pdf" download="Sanjay_Sripada_Resume.pdf">Download resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="wrap">
+    <footer>
+      <p>© <span id="year"></span> Sanjay Sripada · Hyderabad</p>
+      <p><a class="back" href="./">All three directions</a></p>
+    </footer>
+  </div>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const header = document.querySelector("header");
+    const btn = document.querySelector(".menu");
+    const nav = document.querySelector("nav");
+    addEventListener("scroll", () => header.classList.toggle("scrolled", scrollY > 8), { passive: true });
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+      btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+      nav.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", "Open menu");
+    }));
+  </script>
+</body>
+</html>

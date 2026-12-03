@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal directions — Sanjay Sripada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #f3efe6; --ink: #16130f; --muted: #5c564c; --line: #ddd4c6; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Instrument Sans", sans-serif; line-height: 1.5;
+    }
+    a { color: inherit; }
+    main { width: min(1100px, calc(100% - 2rem)); margin: 0 auto; padding: 3rem 0 4rem; }
+    .kicker { letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.75rem; color: #c2410c; margin: 0; }
+    h1 {
+      font-family: "Instrument Serif", serif; font-weight: 400;
+      font-size: clamp(2.8rem, 6vw, 4.6rem); letter-spacing: -0.03em;
+      line-height: 0.95; margin: 0.4rem 0 0.8rem;
+    }
+    .intro { max-width: 42rem; color: var(--muted); font-size: 1.08rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+    article {
+      background: #faf7f2; border: 1px solid var(--line); padding: 1.15rem 1.15rem 1.25rem;
+      display: flex; flex-direction: column; gap: 0.7rem; min-height: 100%;
+    }
+    article h2 { margin: 0; font-size: 1.55rem; letter-spacing: -0.03em; }
+    article p { margin: 0; color: var(--muted); }
+    .swatches { display: flex; gap: 0.4rem; }
+    .swatches i { width: 1.4rem; height: 1.4rem; display: block; border: 1px solid rgba(0,0,0,0.08); }
+    .open {
+      margin-top: auto; display: inline-flex; align-items: center; justify-content: center;
+      min-height: 2.6rem; background: var(--ink); color: #f4efe6; text-decoration: none;
+    }
+    .open:hover { background: #c2410c; }
+    .note { margin-top: 1.6rem; color: var(--muted); max-width: 46rem; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">Revamp · three full pages</p>
+    <h1>Pick a direction.</h1>
+    <p class="intro">Same name, same roles, same products. Three different portals. The live site stays as it is until you choose one to ship.</p>
+    <div class="grid">
+      <article>
+        <div class="swatches">
+          <i style="background:#f4efe6"></i><i style="background:#16130f"></i><i style="background:#c2410c"></i>
+        </div>
+        <h2>Press</h2>
+        <p>Editorial paper and a serif name the size of a poster. Work reads like a magazine index. The one people remember.</p>
+        <p>Instrument Serif + Instrument Sans</p>
+        <a class="open" href="press.html">Open Press</a>
+      </article>
+      <article>
+        <div class="swatches">
+          <i style="background:#0c0f0e"></i><i style="background:#f3f1ea"></i><i style="background:#d6ff4a"></i>
+        </div>
+        <h2>Signal</h2>
+        <p>Dark control surface. Identity stays in a left rail, proof sits in a ledger. Built for a recruiter who scans in seconds.</p>
+        <p>Familjen Grotesk + IBM Plex Mono</p>
+        <a class="open" href="signal.html">Open Signal</a>
+      </article>
+      <article>
+        <div class="swatches">
+          <i style="background:#143028"></i><i style="background:#f6f1e8"></i><i style="background:#a67c42"></i>
+        </div>
+        <h2>Atelier</h2>
+        <p>Forest first screen, cream body, portrait in a print frame. Warm and senior, closer to a studio than a template.</p>
+        <p>Fraunces + Sora</p>
+        <a class="open" href="atelier.html">Open Atelier</a>
+      </article>
+    </div>
+    <p class="note">Recommendation: ship <strong>Press</strong> if the goal is a portfolio that does not look like every other engineer site. Ship <strong>Signal</strong> if the goal is hiring managers reading metrics first. <strong>Atelier</strong> if the portrait and a warmer personal brand should lead.</p>
+  </main>
+</body>
+</html>
