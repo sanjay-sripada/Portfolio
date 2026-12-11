@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <defs>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14857B"/>
+      <stop offset="1" stop-color="#0D5F59"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-40 -40)">
+    <rect x="40" y="40" width="260" height="260" rx="64" fill="url(#tealGrad)"/>
+    <path fill="#F6FAF9" d="M92 113 Q92 100 106 100 Q116 100 122 106 L185 157 L185 113 L242 115 Q260 124 262 140 L262 208 Q262 230 240 230 L205 230 L140 173 L140 201 Q140 214 128 218 L106 230 Q92 236 92 218 Z"/>
+    <path fill="#14857B" d="M207 125 L244 143 L207 163 Z" opacity="0.85"/>
+    <rect x="206" y="180" width="42" height="9" rx="4.5" fill="#14857B"/>
+    <rect x="206" y="199" width="42" height="9" rx="4.5" fill="#14857B"/>
+  </g>
+</svg>

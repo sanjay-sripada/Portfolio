@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forge · Sanjay Sripada</title>
+  <meta name="description" content="Forge is a local AI engineering engine: plan, build, QA, a headless browser, review, and ship, with a localhost console.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <p class="kicker">05 · AI engineering</p>
+    <h1>Forge</h1>
+    <p class="lead">A local engine for taking a product from idea to ship: plan, build, QA, a real browser, review, and a canary. Skills stay in the editor. The console stays on your machine.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://github.com/sanjay-sripada/forge" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+
+    <h2>Overview</h2>
+    <p>Forge is a set of skills and CLIs, plus a Playwright browser you own. One path runs the whole loop. The pieces also run on their own: plan a change, build it, smoke-test it, open the app, review it, ship it.</p>
+
+    <h2>The problem</h2>
+    <p>An AI coding session jumps between chat, a terminal, and a browser, and the plan disappears when the chat does. Forge keeps the steps as commands and skills, with a browser daemon and a decision log on disk.</p>
+    <ul>
+      <li>Run plan, build, QA, browse, review, and ship as separate skills.</li>
+      <li>Drive a headless Chromium without leaving the toolchain.</li>
+      <li>Work in Cursor and in Claude Code from the same install.</li>
+      <li>Keep config, sessions, and telemetry on the machine.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>The loop</h3>
+        <p>Idea, plan, build, QA, browse, review, ship, canary. <code>/forge-one-go</code> runs that path. Investigate is there when something breaks.</p>
+      </article>
+      <article>
+        <h3>Skills</h3>
+        <p>Installed into Cursor (<code>~/.cursor/skills</code>) and Claude Code (<code>~/.claude/skills</code>). The editor calls them. They are not a hosted product.</p>
+      </article>
+      <article>
+        <h3>Browser</h3>
+        <p>Goto, new tab, click, network, console errors, accessibility diff, traces, HAR, and cookie import. Headless or headed. The daemon idles out after 30 minutes.</p>
+      </article>
+      <article>
+        <h3>Console</h3>
+        <p><code>forge-ui</code> serves mission control at <code>127.0.0.1:9477</code>. Localhost only. Deep links for ship, eval, and decisions.</p>
+      </article>
+      <article>
+        <h3>Packs and CI</h3>
+        <p>Scaffolds for saas, internal tools, agency, and startup. Product repos can copy an eval workflow. The Forge repo runs <code>forge-eval --ci</code> on every pull request.</p>
+      </article>
+      <article>
+        <h3>Ops on disk</h3>
+        <p>Doctor, upgrade, changelog draft from git log, a decision log you can redact, and telemetry that is opt-in and local.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Runtime</h3>
+        <p>Bun and TypeScript. Install clones the engine to <code>~/.forge-engine</code> and links the skills.</p>
+      </article>
+      <article>
+        <h3>Browser daemon</h3>
+        <p>Playwright, owned by Forge. State lives in <code>~/.forge/browse.json</code> with a bearer token. Switching headed and headless restarts the daemon.</p>
+      </article>
+      <article>
+        <h3>Config</h3>
+        <p><code>~/.forge/config.yaml</code> holds auto-upgrade, setup host, and telemetry. Nothing in this console is a public URL.</p>
+      </article>
+      <article>
+        <h3>Where to try it</h3>
+        <p>There is no hosted demo. Clone the repo and run <code>forge-ui</code> against a local product.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

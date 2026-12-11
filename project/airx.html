@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIRX · Sanjay Sripada</title>
+  <meta name="description" content="AIRX publishes AR product pages with QR codes, place-in-room models, spec-grounded answers, and lead capture.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/airx-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">06 · AR commerce</p>
+        <h1>AIRX</h1>
+      </div>
+    </div>
+    <p class="lead">Upload a product, publish an AR page, share a QR code. A shopper places the model in the room and asks questions that are answered from the specs.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://airx-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/AIRX" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://airx-beta.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/airx-preview.png" alt="AIRX website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>AIRX is a small commerce stack for augmented reality. A store publishes products. A guest can open the catalog with no account, or scan a store QR and land on that catalog. The model and the Q&amp;A sit on the same page.</p>
+
+    <h2>The problem</h2>
+    <p>A photo does not show scale, and a spec sheet does not answer the question someone asks while standing in the room. AIRX puts the 3D model and a spec-grounded assistant on one link.</p>
+    <ul>
+      <li>Publish an AR page without a custom app install for the shopper.</li>
+      <li>Support place-in-room on both iOS and Android.</li>
+      <li>Answer product questions from the real specs, not a generic chat.</li>
+      <li>Turn a viewing session into a WhatsApp chat or a contact form.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>AR viewer</h3>
+        <p>GLB and USDZ models. Place in room on iOS and Android.</p>
+      </article>
+      <article>
+        <h3>Assistant</h3>
+        <p>Product questions use the specs on that item. Free-tier LLM providers power the answers.</p>
+      </article>
+      <article>
+        <h3>QR and links</h3>
+        <p>Every product has a share link and a scannable QR. A store QR opens that store’s catalog. Guests can browse with no sign-in.</p>
+      </article>
+      <article>
+        <h3>Leads</h3>
+        <p>An AR session can become a WhatsApp chat or a contact form.</p>
+      </article>
+      <article>
+        <h3>Free tier</h3>
+        <p>3 published products, 5 total, 50 AI requests a month, 500 MB, one teammate, AR pages, store QR, and lead capture.</p>
+      </article>
+      <article>
+        <h3>Paid tiers</h3>
+        <p>Early Access raises the limits and adds dashboard AI plus optional branding removal. Growth is listed at ₹4,999 per month.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js for the store dashboard and the public AR pages.</p>
+      </article>
+      <article>
+        <h3>Data</h3>
+        <p>Supabase for products, storage, and accounts.</p>
+      </article>
+      <article>
+        <h3>3D</h3>
+        <p>Model Viewer for the in-browser model. USDZ for Apple’s place-in-room path, GLB for the rest.</p>
+      </article>
+      <article>
+        <h3>Models</h3>
+        <p>Groq or Gemini, constrained to the product specs for customer questions.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

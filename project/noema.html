@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noema · Sanjay Sripada</title>
+  <meta name="description" content="Noema indexes a YouTube channel and answers questions with timestamps from the transcripts.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/noema-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">07 · Video RAG</p>
+        <h1>Noema</h1>
+      </div>
+    </div>
+    <p class="lead">Paste a YouTube channel. Ask in plain language. The answer comes from the transcripts, with the timestamp you can open.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://mvp-three-dun.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/mvp" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://mvp-three-dun.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/noema-preview.png" alt="Noema website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>Noema turns hours of video into a library you can question. It is retrieval over a channel, not a summary of one video. You add a channel URL or a list of links. Transcripts are chunked, embedded, and stored with the time they were said.</p>
+
+    <h2>The problem</h2>
+    <p>Finding one sentence in a long catalog means scrubbing. A researcher wants a citation. A student does not want to rewatch the lecture. A creator wants a line from their own back catalog. The moment matters as much as the sentence.</p>
+    <ul>
+      <li>Ingest a channel or a chosen list of videos.</li>
+      <li>Index transcripts so a question can span more than one video.</li>
+      <li>Keep a timestamp on every chunk so the answer can be checked.</li>
+      <li>Stay inside what was said.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Add a channel</h3>
+        <p>Paste a YouTube channel URL, or a list of video links. Processing starts from that.</p>
+      </article>
+      <article>
+        <h3>Index the words</h3>
+        <p>Transcripts are split into chunks and embedded, each with timestamp precision.</p>
+      </article>
+      <article>
+        <h3>Ask</h3>
+        <p>A question returns a cited answer and the moments it came from, across the library you added.</p>
+      </article>
+      <article>
+        <h3>Who it’s for</h3>
+        <p>Researchers citing interviews, students replacing a rewatch, people staying current, and creators mining their own videos.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js for the library and the chat.</p>
+      </article>
+      <article>
+        <h3>Search</h3>
+        <p>pgvector stores the embeddings so a question retrieves the nearest transcript chunks.</p>
+      </article>
+      <article>
+        <h3>Model</h3>
+        <p>OpenAI writes the answer from those chunks. The timestamp stays attached so you can verify it.</p>
+      </article>
+      <article>
+        <h3>Accounts</h3>
+        <p>Clerk for sign-in, so a library belongs to a person.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumus · Sanjay Sripada</title>
+  <meta name="description" content="Lumus searches Slack, GitHub, Notion, and private files, then answers with citations you can open.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/lumus-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">02 · Company knowledge</p>
+        <h1>Lumus</h1>
+      </div>
+    </div>
+    <p class="lead">One search and one chat across the tools a company already uses. Every answer links back to the page, pull request, message, or private file it came from.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://cbos-web.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/cbos" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://cbos-web.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/lumus-preview.png" alt="Lumus website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>Lumus is an intelligence layer for a team. Admins connect shared sources. Each person can also add files only they can see. Search and ask run across both, and the answer shows its sources.</p>
+
+    <h2>The problem</h2>
+    <p>The answer to one question usually lives in Slack, a GitHub thread, and a Notion page at the same time. People re-ask, or they open five tools. Private docs — an offer letter, a salary note — cannot sit in the same pile as the company wiki.</p>
+    <ul>
+      <li>Connect the live stack without copying it into another wiki.</li>
+      <li>Backfill history, then keep the index current as work happens.</li>
+      <li>Search and ask in one place, with a citation on every claim.</li>
+      <li>Keep personal files owner-only, separate from the shared library.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Team sources</h3>
+        <p>Slack, GitHub, Notion, Microsoft 365, Dropbox, Linear, Asana, Zoom, Jira, HubSpot, and Confluence. Admins connect with OAuth and existing org permissions.</p>
+      </article>
+      <article>
+        <h3>Personal sources</h3>
+        <p>Each member uploads files or connects their own Drive and Notion. Teammates and admins cannot read them.</p>
+      </article>
+      <article>
+        <h3>Sync</h3>
+        <p>Historical docs and threads are indexed on day one. New pages, pull requests, and messages flow in after that. No manual re-index.</p>
+      </article>
+      <article>
+        <h3>Search</h3>
+        <p>Semantic and keyword search together, ranked by relevance and recency, with a source badge on every result.</p>
+      </article>
+      <article>
+        <h3>Cited answers</h3>
+        <p>Multi-step questions return excerpts, links, and a confidence score. Conversation history carries forward. Voice input covers 40+ languages.</p>
+      </article>
+      <article>
+        <h3>Labs</h3>
+        <p>Once sources are connected, agents and workflows can watch the company. A change to a system still waits for approval.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js and TypeScript. Clerk handles sign-in.</p>
+      </article>
+      <article>
+        <h3>Data</h3>
+        <p>PostgreSQL and Supabase hold the index. Shared and personal scopes stay separate.</p>
+      </article>
+      <article>
+        <h3>Answers</h3>
+        <p>Claims are drawn only from sources that person can access. Nothing is answered from someone else’s private files.</p>
+      </article>
+      <article>
+        <h3>Coming next</h3>
+        <p>Gmail, Google Drive, and Figma are on the product roadmap. They are not live connectors yet.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebAR experiments · Sanjay Sripada</title>
+  <meta name="description" content="Three WebAR studies: marker-based clothing try-on, voice-controlled scenes, and the Overlie demo.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <p class="kicker">09 · Studies</p>
+    <h1>WebAR experiments</h1>
+    <p class="lead">Three browser AR studies from the Immersion years: clothing on a marker, scenes you talk to, and Overlie, which you can still open.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://sanjay-sripada.github.io/Overlie/" target="_blank" rel="noopener noreferrer">Overlie demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/Overlie" target="_blank" rel="noopener noreferrer">Overlie</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/StepOne-AR" target="_blank" rel="noopener noreferrer">StepOne AR</a>
+    </div>
+
+    <h2>Overview</h2>
+    <p>These were studies in making 3D content show up on a phone browser: a marker for clothing, voice as input, and a small public demo. They sit next to the client work — A-Frame scenes, WebAR tracking, and Node backends where the experience needed one.</p>
+
+    <h2>The problem</h2>
+    <p>Each study asked a different question. Can a garment sit on a printed marker. Can a scene react to speech. Can a stranger open an AR page with no install.</p>
+    <ul>
+      <li>Track a marker and attach clothing content to it.</li>
+      <li>Add voice so an AR scene is not only a silent model.</li>
+      <li>Publish at least one experience on a public URL.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>StepOne AR</h3>
+        <p>Marker-based AR for clothing. The camera locks to a marker and the garment content is drawn on it. JavaScript, in the browser.</p>
+      </article>
+      <article>
+        <h3>Voice-controlled AR</h3>
+        <p>Scenes that take speech as input. At Immersion this used Amazon Polly for real-time voice on the AR apps, next to the A-Frame client.</p>
+      </article>
+      <article>
+        <h3>Overlie</h3>
+        <p>A public augmented-reality page. Open the demo, or read the small repo that hosts it.</p>
+      </article>
+      <article>
+        <h3>Shared client stack</h3>
+        <p>A-Frame and WebAR across the studies. The wider Immersion set also used AR.js, 8th Wall, and ARCore when the device path needed them.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>StepOne AR</h3>
+        <p>Marker tracking in the browser. Repo: sanjay-sripada/StepOne-AR. No hosted demo beyond the source.</p>
+      </article>
+      <article>
+        <h3>Voice</h3>
+        <p>Client AR libraries plus Amazon Polly, from the Immersion voice work. This one does not have its own public repo link.</p>
+      </article>
+      <article>
+        <h3>Overlie</h3>
+        <p>Static GitHub Pages build. The page needs a camera-capable browser; the repo itself is the scene.</p>
+      </article>
+      <article>
+        <h3>Related</h3>
+        <p>The product version of this work is <a href="ar-cards.html">AR Cards</a>: templates, social links, and a QR code.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

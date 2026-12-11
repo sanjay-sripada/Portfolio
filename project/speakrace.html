@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeakRace · Sanjay Sripada</title>
+  <meta name="description" content="SpeakRace is a reading race: the car moves when your words match, and a score covers pronunciation, accuracy, pace, fluency, and expression.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/speakrace-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">04 · Speaking coach</p>
+        <h1>SpeakRace</h1>
+      </div>
+    </div>
+    <p class="lead">Read a passage out loud. The car moves when the words match. A mistake or a long pause stops the car until you say the word.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://speak-race.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/SpeakRace" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://speak-race.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/speakrace-preview.png" alt="SpeakRace website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>SpeakRace is a speaking drill in the shape of a race. You pick a passage or upload your own. The app reads with you, listens on the microphone, and scores the run when you finish. Chrome or Edge, with the mic allowed.</p>
+
+    <h2>The problem</h2>
+    <p>Reading practice is easy to quit because nothing reacts. SpeakRace makes accuracy visible: the car only advances on a match, and a miss is a stop, not a silent skip.</p>
+    <ul>
+      <li>Practice a known passage or your own text.</li>
+      <li>Keep going through accent and small pronunciation differences.</li>
+      <li>Stop on errors and long pauses, with a coach tip.</li>
+      <li>End with a score you can read, not a single “good job.”</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Choose a track</h3>
+        <p>Built-in passages at set paces, from an easy 100 words per minute to a harder 130. Or upload .txt, .md, .pdf, or .csv, or paste text.</p>
+      </article>
+      <article>
+        <h3>A short run</h3>
+        <p>Uploaded files are cut to the first 150 words so a session stays focused.</p>
+      </article>
+      <article>
+        <h3>The race</h3>
+        <p>Press start. Speech synthesis reads. The mic listens. Matched words move the car. A miss or a long pause turns the light red until the word is said.</p>
+      </article>
+      <article>
+        <h3>Speaking score</h3>
+        <p>Pronunciation 35%, reading accuracy 30%, pace 15%, fluency 10%, expression 10%, plus a coach summary.</p>
+      </article>
+      <article>
+        <h3>Always-on matching</h3>
+        <p>Browser speech recognition is biased toward the passage. Phonetic matching treats “beautiful” and “beautifool” as close. Stray tokens are ignored.</p>
+      </article>
+      <article>
+        <h3>Optional Whisper</h3>
+        <p>With an OpenAI key, short mic chunks go to whisper-1 with the passage as context. The race then shows Whisper plus the same matcher.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js App Router and Tailwind CSS. Scoring and word alignment run in the browser.</p>
+      </article>
+      <article>
+        <h3>Speech</h3>
+        <p>Web Speech Synthesis for the voice. Web Speech Recognition for the listener. No key required for the base race.</p>
+      </article>
+      <article>
+        <h3>Whisper path</h3>
+        <p>Optional <code>/api/transcribe</code> route. The key stays in env, not in the page.</p>
+      </article>
+      <article>
+        <h3>Not built yet</h3>
+        <p>Phase 2 in the repo: adaptive speed, shadow reading, extra themes, and progress history with streaks.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

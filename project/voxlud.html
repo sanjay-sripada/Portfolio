@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voxlud · Sanjay Sripada</title>
+  <meta name="description" content="Voxlud turns a text prompt into a playable browser game, with accounts, a gallery, and a share link.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/voxlud-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">03 · Prompt to play</p>
+        <h1>Voxlud</h1>
+      </div>
+    </div>
+    <p class="lead">Describe a game. Get something you can play in the browser, save under your account, and send as a link.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://voxlud.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/voxlud" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://voxlud.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/voxlud-preview.png" alt="Voxlud website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>Voxlud is a prompt-to-playable app. A model returns a structured game config — type, theme, difficulty — and the browser renders it. If the model call fails, a built-in parser still produces a game, so generation does not stop.</p>
+
+    <h2>The problem</h2>
+    <p>A small game usually means an engine, assets, and a build. Voxlud keeps the loop inside one site: write a sentence, play the result, share it.</p>
+    <ul>
+      <li>Turn a text prompt into a playable game in seconds.</li>
+      <li>Cover a fixed set of game types instead of an open-ended engine.</li>
+      <li>Let people keep their own games and browse a public gallery.</li>
+      <li>Give every game a URL.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Prompt to game</h3>
+        <p>Describe what you want. The result is playable in the browser.</p>
+      </article>
+      <article>
+        <h3>Seventeen types</h3>
+        <p>Pong, Snake, Breakout, Runner, Clicker, Flappy, Shooter, Tetris, Memory, Whack, Dodge, 2048 Slide, Catch, Cross, Stack, Simon, and Reaction.</p>
+      </article>
+      <article>
+        <h3>Your games</h3>
+        <p>Create, view, share, and delete games on your account. Creating and deleting are limited to the owner.</p>
+      </article>
+      <article>
+        <h3>Gallery and links</h3>
+        <p>A public gallery of community and demo games. Each game has its own URL.</p>
+      </article>
+      <article>
+        <h3>Sign-in</h3>
+        <p>Google in one click, or email and password. Creating a game and My Games require a session.</p>
+      </article>
+      <article>
+        <h3>Always a result</h3>
+        <p>The model response is validated before it is saved. A rule-based parser covers a missing key or a failed call.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js 16 and TypeScript. Pages, API routes, the game canvas, and auth live in the app.</p>
+      </article>
+      <article>
+        <h3>Data and auth</h3>
+        <p>Supabase Auth and PostgreSQL. Row Level Security on every table. Profiles are created by a database trigger. Play and like counts use security-definer functions.</p>
+      </article>
+      <article>
+        <h3>Models</h3>
+        <p>OpenAI, Groq, Hugging Face, Ollama, or OpenRouter. OpenAI can use JSON mode. The others return text that is parsed and checked.</p>
+      </article>
+      <article>
+        <h3>Passwords</h3>
+        <p>Supabase Auth hashes passwords. The app never stores them.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

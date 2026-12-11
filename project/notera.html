@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notera AI · Sanjay Sripada</title>
+  <meta name="description" content="Notera AI turns a YouTube video into notes, timestamped chapters, questions, and flashcards grounded in that video.">
+  <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="case-bar">
+    <a class="word" href="../index.html">Sanjay Sripada</a>
+    <a class="back" href="../index.html#work">All work</a>
+  </header>
+  <main class="case" id="main">
+    <div class="case-title">
+      <img class="mark" src="../assets/img/projects/notera-logo.svg" alt="" width="56" height="56">
+      <div>
+        <p class="kicker">01 · Video learning</p>
+        <h1>Notera AI</h1>
+      </div>
+    </div>
+    <p class="lead">Paste a public YouTube link. Notera writes the first pass — overview, chapters, and timestamps — so you can stay with the idea instead of pausing to scribble.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://noterai.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <a class="btn" href="https://github.com/sanjay-sripada/videonotesai" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <a class="preview" href="https://noterai.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="../assets/img/projects/notera-preview.png" alt="Notera AI website" width="1280" height="800">
+    </a>
+
+    <h2>Overview</h2>
+    <p>Notera is a learning workspace for a single video. It takes a lecture, tutorial, or talk, pulls the captions it can retrieve, and turns that into notes you can search, question, and revisit. Summaries are the start. Notes, questions, and flashcards are how the idea stays.</p>
+
+    <h2>The problem</h2>
+    <p>A long video is easy to finish and hard to remember. The usual loop is pause, type, lose the thread, then hunt for the sentence you meant to rewind. Notera keeps you in the video and writes the record beside it.</p>
+    <ul>
+      <li>Import any public YouTube lecture, tutorial, or talk from a link.</li>
+      <li>Produce an overview, chapters, and a timestamp on every idea.</li>
+      <li>Answer follow-up questions from that video, and point back to the moment.</li>
+      <li>Turn a watch into flashcards you can flip later.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <div class="case-grid">
+      <article>
+        <h3>Drop in a video</h3>
+        <p>Paste a YouTube link. Notera saves the video and the captions it can retrieve.</p>
+      </article>
+      <article>
+        <h3>Structured notes</h3>
+        <p>Overview, chapters, key concepts, and a timestamp on each idea, written while you watch.</p>
+      </article>
+      <article>
+        <h3>Questions from the video</h3>
+        <p>Ask in plain language. The answer stays in what was said and links back to that moment.</p>
+      </article>
+      <article>
+        <h3>Flashcards</h3>
+        <p>Concepts become cards tied to a timestamp, so a good watch can be reviewed later.</p>
+      </article>
+    </div>
+
+    <h2>How it’s built</h2>
+    <div class="case-grid">
+      <article>
+        <h3>App</h3>
+        <p>Next.js, Tailwind CSS, and shadcn/ui for the workspace.</p>
+      </article>
+      <article>
+        <h3>Data</h3>
+        <p>Prisma and PostgreSQL store videos, notes, and the knowledge you come back to.</p>
+      </article>
+      <article>
+        <h3>AI</h3>
+        <p>OpenAI writes the notes and answers. Questions are grounded in the video, not a general chat.</p>
+      </article>
+      <article>
+        <h3>Boundary</h3>
+        <p>Public YouTube links only. If captions can’t be retrieved, there is nothing to learn from.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

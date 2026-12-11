@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Lumus">
+  <rect width="48" height="48" rx="10" fill="#F8F7F4"/>
+  <g stroke="#3A4578" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="24" y1="24" x2="24" y2="6" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="24" y1="24" x2="39.59" y2="15" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="24" y1="24" x2="39.59" y2="33" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="24" y1="24" x2="24" y2="42" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="24" y1="24" x2="8.41" y2="33" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="24" y1="24" x2="8.41" y2="15" stroke-width="1" stroke-opacity="0.35"/>
+    <polygon points="24,6 39.59,15 39.59,33 24,42 8.41,33 8.41,15" fill="none" stroke-width="1" stroke-opacity="0.35"/>
+  </g>
+  <circle cx="24" cy="6" r="2" fill="#3A4578"/>
+  <circle cx="39.59" cy="15" r="2" fill="#3A4578"/>
+  <circle cx="39.59" cy="33" r="2" fill="#3A4578"/>
+  <circle cx="24" cy="42" r="2" fill="#3A4578"/>
+  <circle cx="8.41" cy="33" r="2" fill="#3A4578"/>
+  <circle cx="8.41" cy="15" r="2" fill="#3A4578"/>
+  <circle cx="24" cy="24" r="6" fill="#3A4578" fill-opacity="0.12"/>
+  <circle cx="24" cy="24" r="3.5" fill="#3A4578"/>
+</svg>
