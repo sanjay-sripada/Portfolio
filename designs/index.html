@@ -23,7 +23,8 @@
       line-height: 0.95; margin: 0.4rem 0 0.8rem;
     }
     .intro { max-width: 42rem; color: var(--muted); font-size: 1.08rem; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 2rem; }
+    @media (min-width: 1000px) { .grid { grid-template-columns: repeat(4, 1fr); } }
     article {
       background: #faf7f2; border: 1px solid var(--line); padding: 1.15rem 1.15rem 1.25rem;
       display: flex; flex-direction: column; gap: 0.7rem; min-height: 100%;
@@ -43,9 +44,9 @@
 </head>
 <body>
   <main>
-    <p class="kicker">Revamp · three full pages</p>
+    <p class="kicker">Revamp · four directions</p>
     <h1>Pick a direction.</h1>
-    <p class="intro">Same name, same roles, same products. Three different portals. The live site stays as it is until you choose one to ship.</p>
+    <p class="intro">Same name, same roles, same products. Four different portals. The live site stays as it is until you choose one to ship.</p>
     <div class="grid">
       <article>
         <div class="swatches">
@@ -74,8 +75,17 @@
         <p>Fraunces + Sora</p>
         <a class="open" href="atelier.html">Open Atelier</a>
       </article>
+      <article>
+        <div class="swatches">
+          <i style="background:#070b09"></i><i style="background:#d4a574"></i><i style="background:#e8956a"></i>
+        </div>
+        <h2>Talkroom</h2>
+        <p>A WebGL lab you talk to instead of scroll. Chat, work carousel, and CV — like a cinematic studio contact page for engineers.</p>
+        <p>Bricolage Grotesque + Three.js</p>
+        <a class="open" href="talkroom.html">Open Talkroom</a>
+      </article>
     </div>
-    <p class="note">Recommendation: ship <strong>Press</strong> if the goal is a portfolio that does not look like every other engineer site. Ship <strong>Signal</strong> if the goal is hiring managers reading metrics first. <strong>Atelier</strong> if the portrait and a warmer personal brand should lead.</p>
+    <p class="note">Recommendation: ship <strong>Press</strong> for editorial standout, <strong>Signal</strong> for metrics-first recruiters, <strong>Atelier</strong> for portrait-led warmth, or <strong>Talkroom</strong> if the wow factor is conversational 3D.</p>
   </main>
 </body>
 </html>

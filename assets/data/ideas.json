@@ -1,0 +1,89 @@
+{
+  "ideas": [
+    {
+      "slug": "personal-intelligence-platform",
+      "title": "Personal Intelligence Platform",
+      "category": "Personal intelligence infrastructure",
+      "status": "validating",
+      "pitch": "An adaptive layer between you and any foundation model — personal memory and preferences on one side, measurable human capability growth on the other.",
+      "problem": "Today's assistants optimize for useful answers and finished tasks, but personal context stays fragmented across chats and providers. People re-explain background and goals, responses stay generic, and easy answers can reduce independent thinking. Almost no product measures whether you actually retain knowledge or solve similar problems without the model.",
+      "audience": "Knowledge workers, builders, and lifelong learners who use multiple AI tools daily and want continuity — not another chat window — without giving up control of what gets remembered.",
+      "solution": "A model-independent platform that sits between the user and OpenAI, Anthropic, Google, and open models. User-approved interactions feed a personal profile, typed memory (semantic, episodic, procedural, project, learning), preference learning, and a knowledge graph. Orchestration classifies intent, builds context, adapts prompts transparently, and evaluates responses. A Human Development layer adds modes (Execute, Explain, Guide, Challenge, Practice, Reflect), gap detection, retrieval practice, and progress tracked with evidence — not vanity scores. MVP phases prove personalization first, then guided learning, then co-evolution.",
+      "differentiation": "Core principle: AI should get better at helping you while you get better at doing the work yourself — not dependency by default. No new foundation model; intelligence comes from memory, orchestration, feedback loops, and rigorous evaluation (acceptance rate, cross-model transfer, independent task performance). Privacy and user control (view, correct, delete memories; opt out of learning) are architectural requirements, not settings footnotes.",
+      "links": [
+        {
+          "label": "Full HLD (Google Doc)",
+          "href": "https://docs.google.com/document/d/1zPlGJ_0wWXcoLSXtmGzG45tdkXK1KqTqxzuX_-dFzG8/preview"
+        }
+      ]
+    },
+    {
+      "slug": "thought-driven-computing",
+      "title": "Thought-Driven Computing",
+      "category": "Human–AI interaction · BCI",
+      "status": "exploring",
+      "pitch": "Move from command-based computing to intention-based interaction — a neural intelligence layer that turns deliberate, user-authorized signals into safe AI actions.",
+      "problem": "Every interface today forces you to translate intention into keystrokes, speech, or touch — friction between what you want and what the machine does. People with severe motor or speech impairments are locked out of conventional control. Worse, technology understands commands, not reliable deliberate intent from neural activity. Assistants still need repeated context; nothing closes the loop from brain to execution safely.",
+      "audience": "First wedge: accessibility (communication, navigation, environmental control) and BCI research labs. Later: AI/OS vendors, robotics, and anyone building the next human–machine interface — not consumers replacing keyboards on day one.",
+      "solution": "A Neural Intelligence Platform that wires BCI hardware to AI without building implants: signal acquisition (EEG-first), processing and calibration, intent recognition for predefined commands (select, confirm, navigate, request help), an AI reasoning layer for context and structured actions, personal adaptation from authorized feedback, and a safety layer with confirmation for sensitive steps. Architecture keeps neural interpretation separate from LLM reasoning so spurious patterns never become instructions.",
+      "differentiation": "Hardware-agnostic software layer — not competing with Neuralink-style manufacturing. Focus on integration, intent classification, contextual AI, personalization, and agentic execution with confidence thresholds. Initial market is research infrastructure and assistive use cases; validation runs on public EEG datasets and small command sets before platform scale. Ethics by design: explicit consent, no “reading thoughts,” local processing where possible, and independent review.",
+      "links": [
+        {
+          "label": "Concept doc (Google Doc)",
+          "href": "https://docs.google.com/document/d/1HvKAabilm9iIVp7QpDgfeIT9512HdUcs7sPq4v-zUGc/preview"
+        }
+      ]
+    },
+    {
+      "slug": "world-models",
+      "title": "World Models",
+      "category": "Physical AI · research",
+      "status": "exploring",
+      "pitch": "AI that learns how environments behave — not just text and pixels — then predicts, simulates, and plans from an internal model of reality.",
+      "problem": "LLMs can talk about gravity but stumble on novel physical outcomes. Image models render plausible scenes without consistent object dynamics. Robots recognize things yet fail to foresee push, lift, or drop effects. Autonomous systems react frame-by-frame without a stable model of how the world evolves. Statistical pattern matching is not the same as understanding objects, space, cause-and-effect, and uncertainty over time.",
+      "audience": "Robotics and autonomy teams, simulation/digital-twin builders, and research groups pushing beyond descriptive AI toward predictive physical intelligence — starting in sim (MuJoCo, Isaac, Gymnasium) before costly real-world data.",
+      "solution": "A seven-layer stack: perception (video, depth, 3D, sensors) → structured world representation (objects, scene graphs, maps, latent state) → dynamics model (next state from current state + action) → physics/causal reasoning blended with learned dynamics → prediction and multi-scenario simulation → planning interface for safe action choice → continual learning from error. Roadmap runs from observation pipelines and object-centric representations through action-conditioned prediction, uncertainty, and cross-environment generalization.",
+      "differentiation": "Research bet on object-centric, spatial, and causal learning — predictive and intervention-aware — with explicit uncertainty and long-horizon evaluation (physical plausibility, planning success, calibration). Moves the goal from “describe the world” to “maintain and update a useful internal model of how it works,” with experiments on state prediction, collisions, action branching, multi-step rollouts, and environment transfer.",
+      "links": [
+        {
+          "label": "Research & architecture doc (Google Doc)",
+          "href": "https://docs.google.com/document/d/1HAB44sgkpry7EpgaVfzt7nwTxcurKV6meU-g5r6OmHQ/preview"
+        }
+      ]
+    },
+    {
+      "slug": "physical-ai-robotics",
+      "title": "Physical AI & Robotics",
+      "category": "Physical AI · robotics",
+      "status": "exploring",
+      "pitch": "From scripted industrial arms to machines that perceive, understand goals in language, plan motion, act safely, and learn from failure in the real world.",
+      "problem": "Most robots are bolted to one task: repeat the same move, follow fixed warehouse routes, or handle a narrow object set. When layouts shift, instructions change, physics surprises you, or obstacles appear, brittle pipelines break. Software intelligence has outpaced adaptability on the factory and warehouse floor — we need systems that generalize physical skills, not another hard-coded program per job.",
+      "audience": "Manufacturing and logistics operators exploring adaptable automation, robotics researchers, and teams building VLA / foundation-model robotics — prototype in sim (MuJoCo, Isaac, ROS 2) before expensive hardware pilots.",
+      "solution": "Seven-layer physical intelligence stack: multi-sensor perception → world understanding (objects, obstacles, constraints; integrates with learned world models) → task decomposition from natural-language goals → planning (motion, MPC, RL, behavior trees) → real-time control → diverse robot hardware → feedback loop for continual learning from failed grasps, navigation errors, and human corrections. Research threads include robot foundation models, vision-language-action, manipulation, navigation, imitation learning, sim-to-real, and explicit safety gating.",
+      "differentiation": "Pairs with the World Models research line — prediction lives upstream; this stack owns closed-loop execution, language-to-skill translation, and deployment metrics (task completion, collision rate, recovery, human intervention). Roadmap: sim environment → perception → manipulation → language tasks → RL/imitation → hardware integration and safety certification mindset.",
+      "links": [
+        {
+          "label": "Research & architecture doc (Google Doc)",
+          "href": "https://docs.google.com/document/d/1eLL7vmtX46zn7vxmd9r4p07JI5a0KHedOTmPd5pvbNs/preview"
+        }
+      ]
+    },
+    {
+      "slug": "continual-learning",
+      "title": "Continual Learning",
+      "category": "ML systems · lifelong AI",
+      "status": "exploring",
+      "pitch": "AI that learns incrementally from experience — new tasks, shifting domains, and updated facts — without catastrophic forgetting or reckless full retrains.",
+      "problem": "The train-once-deploy-forever loop breaks when users, environments, and knowledge keep changing. Fine-tuning on new data often erases old capabilities. Systems struggle to separate transient context from durable knowledge, resolve contradictions, and reject noisy or malicious updates. Full retraining is slow, expensive, and still does not give you governed, reversible change in production.",
+      "audience": "Teams shipping personal or enterprise AI, robotics, and autonomous systems that must adapt in the field — plus researchers comparing task-, class-, domain-incremental, online, lifelong, and test-time adaptation setups.",
+      "solution": "A governed learning stack: experience collection → validation and relevance filtering → adaptation engine (online, incremental, PEFT, RL, self-supervised) → typed memory (working, episodic, semantic, procedural, external, parametric) → consolidation and contradiction handling → forgetting prevention (replay, EWC, adapters, distillation) → evaluation gate before any update ships (new vs. old task metrics, safety, regression, versioning). Not everything belongs in weights — facts can live in external stores while skills live in procedural memory.",
+      "differentiation": "Infrastructure thesis, not a single algorithm: update approval, reversible model registry, and explicit retention metrics (forgetting rate, forward/backward transfer). Connects upward to Personal Intelligence (preference/memory loops) and outward to world models and physical agents (M11 in the doc). Experiments start with sequential tasks, replay vs. no replay, EWC, incremental classes, external fact memory, and gated deployments.",
+      "links": [
+        {
+          "label": "Research & architecture doc (Google Doc)",
+          "href": "https://docs.google.com/document/d/1l9E9wt4rLK8Rn-ONTUsKZWv5JnPMzVOajoJNGmlOXus/preview"
+        }
+      ]
+    }
+  ]
+}

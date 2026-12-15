@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talkroom — Sanjay Sripada</title>
+  <meta name="description" content="A conversational lab portfolio — ask Sanjay Sripada about backends, AI products, and shipped work.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="talkroom.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.170.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#composer-input">Skip to ask</a>
+
+  <div id="scene-wrap" aria-hidden="true">
+    <div id="scene-fallback"></div>
+  </div>
+
+  <div class="ui">
+    <header class="top">
+      <div class="identity">
+        <h1 class="name">Sanjay Sripada<span class="dot">.</span></h1>
+        <p class="role">Senior software engineer — the lab, Hyderabad</p>
+        <p class="status">Now shipping <strong>AI Skills</strong> &amp; <strong>Auto Generator</strong> at Prezent · Lab time <time id="local-time">--:--</time> IST</p>
+      </div>
+      <div class="menu-wrap">
+        <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-pop" aria-label="Menu">
+          <span></span>
+        </button>
+        <nav class="menu-pop" id="menu-pop" aria-label="Primary">
+          <button type="button" id="nav-work">Work</button>
+          <button type="button" id="nav-cv">CV</button>
+          <a href="mailto:nani.sanjay02@gmail.com">Write to me</a>
+          <a href="../index.html">Main site</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="room-spacer" aria-hidden="true"></div>
+
+    <div class="composer-wrap">
+      <form class="composer" id="composer-form">
+        <label class="visually-hidden" for="composer-input">Ask Sanjay a question</label>
+        <input id="composer-input" name="q" type="text" autocomplete="off" placeholder="Ask anything — Notera, Prezent, the stack, hiring…" enterkeyhint="send">
+        <button type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 19V5M12 5l-5 5M12 5l5 5"/>
+          </svg>
+        </button>
+      </form>
+      <div class="chips">
+        <button type="button" data-ask="What is Notera?">Notera</button>
+        <button type="button" data-ask="Tell me about Prezent and AI Skills">Prezent</button>
+        <button type="button" data-ask="What is your stack?">Stack</button>
+        <button type="button" data-ask="Are you open to roles?">Hiring</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="sheet" id="sheet-chat" aria-label="Conversation">
+    <div class="sheet-panel" role="dialog" aria-labelledby="chat-title">
+      <div class="sheet-head">
+        <h2 id="chat-title">Conversation</h2>
+        <div class="sheet-actions">
+          <button type="button" id="start-over">Start over</button>
+          <button type="button" id="back-room">Back to the room</button>
+        </div>
+      </div>
+      <div class="sheet-body">
+        <div class="chat-log" id="chat-log"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet" id="sheet-work" aria-label="Work">
+    <div class="sheet-panel" role="dialog" aria-labelledby="work-title">
+      <div class="sheet-head">
+        <h2 id="work-title">Work</h2>
+        <div class="sheet-actions">
+          <button type="button" id="work-prev">Previous project</button>
+          <button type="button" id="work-next">Next project</button>
+          <button type="button" id="close-work">Back to the room</button>
+        </div>
+      </div>
+      <div class="sheet-body" id="work-body"></div>
+    </div>
+  </section>
+
+  <section class="sheet" id="sheet-cv" aria-label="CV">
+    <div class="sheet-panel" role="dialog" aria-labelledby="cv-title">
+      <div class="sheet-head">
+        <h2 id="cv-title">CV</h2>
+        <div class="sheet-actions">
+          <a href="../sanjaysripada.pdf" download style="font-size:0.78rem;padding:0.4rem 0.65rem;border:1px solid rgba(255,255,255,0.1);border-radius:0.45rem;text-decoration:none;">Download PDF</a>
+          <button type="button" id="close-cv">Back to the room</button>
+        </div>
+      </div>
+      <div class="sheet-body">
+        <div class="cv-metrics">
+          <div><strong>7+</strong><span>years shipping</span></div>
+          <div><strong>20+</strong><span>teams · AI Skills</span></div>
+          <div><strong>50+</strong><span>Auto Generator users</span></div>
+        </div>
+        <article class="cv-block">
+          <p class="when">Dec 2024 – Present</p>
+          <h3>Senior Software Engineer <span>Prezent AI · Remote</span></h3>
+          <ul>
+            <li>AI Skills framework — schema, versioning, triggers; 20+ teams.</li>
+            <li>Auto Generator from Notion, Outlook, SharePoint, Smartsheet, Glean; 50+ customers.</li>
+            <li>Serverless Node on AWS Lambda; up to 80% lower latency, 40% faster APIs.</li>
+          </ul>
+        </article>
+        <article class="cv-block">
+          <p class="when">Sep 2021 – Oct 2024</p>
+          <h3>Software Engineer <span>Ksolves India · Remote</span></h3>
+          <ul>
+            <li>Express / TypeScript microservices for enterprise CMS workflows.</li>
+            <li>Localization across 14 markets; 30+ enterprise onboardings.</li>
+          </ul>
+        </article>
+        <article class="cv-block">
+          <p class="when">Jul 2019 – Sep 2021</p>
+          <h3>Software Engineer <span>Immersion Software Labs</span></h3>
+          <ul>
+            <li>REST APIs, WebAR templates, JWT, Stripe, Amazon Polly.</li>
+          </ul>
+        </article>
+        <article class="cv-block">
+          <p class="when">Education</p>
+          <h3>B.Tech, Information Technology <span>KITS Warangal · 2015–2019</span></h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+  </style>
+
+  <script type="module" src="talkroom.js"></script>
+</body>
+</html>
