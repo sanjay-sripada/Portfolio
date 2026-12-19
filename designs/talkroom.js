@@ -5,7 +5,7 @@ const PROJECTS = [
     id: "notera",
     name: "Notera AI",
     tag: "Video learning",
-    blurb: "Turn watching into knowing — YouTube transcripts into structured study notes with chapters and searchable knowledge.",
+    blurb: "A video library with notes, review, and a knowledge graph. Next: understand what’s on screen, not only what was said.",
     stack: "Next.js · Prisma · PostgreSQL · OpenAI",
     img: "../assets/img/projects/notera-preview.png",
     details: "../project/notera.html",
