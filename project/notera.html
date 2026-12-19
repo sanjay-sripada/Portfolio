@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Notera AI · Sanjay Sripada</title>
-  <meta name="description" content="Notera AI turns a YouTube video into notes, timestamped chapters, questions, and flashcards grounded in that video.">
+  <meta name="description" content="Notera AI is a video learning workspace: notes, review, and a personal knowledge graph. Next is understanding what is on screen, not only the transcript.">
   <link rel="icon" href="../assets/img/favicon.ico?v=2" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +25,7 @@
         <h1>Notera AI</h1>
       </div>
     </div>
-    <p class="lead">Paste a public YouTube link. Notera writes the first pass — overview, chapters, and timestamps — so you can stay with the idea instead of pausing to scribble.</p>
+    <p class="lead">A library for lectures you actually want to remember. Notera writes the notes, schedules the review, and connects the ideas across videos. Seeing the frames themselves is the work still ahead.</p>
     <div class="actions">
       <a class="btn solid" href="https://noterai.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
       <a class="btn" href="https://github.com/sanjay-sripada/videonotesai" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -35,34 +35,58 @@
     </a>
 
     <h2>Overview</h2>
-    <p>Notera is a learning workspace for a single video. It takes a lecture, tutorial, or talk, pulls the captions it can retrieve, and turns that into notes you can search, question, and revisit. Summaries are the start. Notes, questions, and flashcards are how the idea stays.</p>
+    <p>Notera is a learning workspace for a library of videos. A lecture, tutorial, or talk becomes notes you can search, question, and review. Concepts from different videos meet in a personal knowledge graph. Summaries are the start. Notes, review, and the graph are how the idea stays.</p>
 
     <h2>The problem</h2>
-    <p>A long video is easy to finish and hard to remember. The usual loop is pause, type, lose the thread, then hunt for the sentence you meant to rewind. Notera keeps you in the video and writes the record beside it.</p>
-    <ul>
-      <li>Import any public YouTube lecture, tutorial, or talk from a link.</li>
-      <li>Produce an overview, chapters, and a timestamp on every idea.</li>
-      <li>Answer follow-up questions from that video, and point back to the moment.</li>
-      <li>Turn a watch into flashcards you can flip later.</li>
-    </ul>
+    <p>A long video is easy to finish and hard to remember. The usual loop is pause, type, lose the thread, then hunt for the sentence you meant to rewind. A second video on the same idea starts from zero. Notera keeps you in the video and writes a record you can come back to.</p>
 
-    <h2>What it does</h2>
+    <h2>Where it stands</h2>
+    <p>The signed-in app is a study workspace, not a one-shot summary. Day-to-day notes and answers run through OpenAI or Groq, grounded in the transcript. A separate Notera engine can already answer health checks and serve a model catalog. On that path, notes, cards, and quizzes are still extractive unless local weights are turned on. They are not the production study path yet.</p>
     <div class="case-grid">
       <article>
-        <h3>Drop in a video</h3>
-        <p>Paste a YouTube link. Notera saves the video and the captions it can retrieve.</p>
+        <h3>Library</h3>
+        <p>YouTube links, caption files, an audio upload you have rights to, or watch-and-capture in Chrome. Each video keeps its transcript and notes.</p>
       </article>
       <article>
-        <h3>Structured notes</h3>
-        <p>Overview, chapters, key concepts, and a timestamp on each idea, written while you watch.</p>
+        <h3>Notes and questions</h3>
+        <p>Overview, chapters, and a timestamp on each idea. Ask in plain language and the answer points back to that moment.</p>
       </article>
       <article>
-        <h3>Questions from the video</h3>
-        <p>Ask in plain language. The answer stays in what was said and links back to that moment.</p>
+        <h3>Review</h3>
+        <p>Flashcards and quizzes from a video, a topic, or the library. Spaced repetition schedules what is due.</p>
       </article>
       <article>
-        <h3>Flashcards</h3>
-        <p>Concepts become cards tied to a timestamp, so a good watch can be reviewed later.</p>
+        <h3>Knowledge graph</h3>
+        <p>Concepts you own, with aliases, cited edges, learning paths, and gaps. Search across the library sits beside it.</p>
+      </article>
+      <article>
+        <h3>Voice</h3>
+        <p>The N bar on the site and in the app scrolls, opens the library, imports a link, and starts a review. Typing still works.</p>
+      </article>
+      <article>
+        <h3>Own engine</h3>
+        <p>A FastAPI service with auth, a catalog, and extractive text tasks. Embeddings, Whisper, and note rephrasing load only with local weights. Training and evaluation are still placeholders.</p>
+      </article>
+    </div>
+
+    <h2>What’s next</h2>
+    <p>The queue is the part that still treats a lecture as words. The engine’s HTTP foundation is in place. The product work after it is to see the video, generate from that evidence, measure the models, and run them without depending on a third-party API for every task.</p>
+    <div class="case-grid">
+      <article>
+        <h3>See the video</h3>
+        <p>Sample frames, read on-screen code and diagrams, and keep spoken, visible, and inferred evidence distinct. Sending every frame to a vision model is not the plan.</p>
+      </article>
+      <article>
+        <h3>Generate from that context</h3>
+        <p>Notes, answers, cards, and quizzes from a real model on the fused lesson. OpenAI and Groq stay as fallbacks.</p>
+      </article>
+      <article>
+        <h3>Train and measure</h3>
+        <p>A dataset from Notera exports, a fine-tune path, and checks for grounding and note quality before a model is promoted.</p>
+      </article>
+      <article>
+        <h3>Run it yourself</h3>
+        <p>A containerized engine, with a documented weights and GPU path, so transcription and generation can run on Notera’s own service.</p>
       </article>
     </div>
 
@@ -70,19 +94,19 @@
     <div class="case-grid">
       <article>
         <h3>App</h3>
-        <p>Next.js, Tailwind CSS, and shadcn/ui for the workspace.</p>
+        <p>Next.js, Tailwind CSS, and shadcn/ui. Home, library, knowledge graph, and review are the workspace.</p>
       </article>
       <article>
         <h3>Data</h3>
-        <p>Prisma and PostgreSQL store videos, notes, and the knowledge you come back to.</p>
+        <p>Prisma and PostgreSQL. Retrieval uses pgvector. The graph is tables in the same database, filled from notes and transcripts.</p>
       </article>
       <article>
         <h3>AI</h3>
-        <p>OpenAI writes the notes and answers. Questions are grounded in the video, not a general chat.</p>
+        <p>A task router across OpenAI, Groq, and Notera’s engine. Questions stay grounded in stored evidence.</p>
       </article>
       <article>
-        <h3>Boundary</h3>
-        <p>Public YouTube links only. If captions can’t be retrieved, there is nothing to learn from.</p>
+        <h3>Capture</h3>
+        <p>Official captions when a token can read them, a pasted or uploaded transcript, audio you upload, or the Chrome extension while you watch.</p>
       </article>
     </div>
   </main>
