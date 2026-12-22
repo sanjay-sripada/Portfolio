@@ -20,6 +20,11 @@ Uncertainty and alternative possible futures.
 
 The long-term goal is to create AI that can construct an internal representation of reality, predict outcomes and use those predictions to make decisions.
 
+<figure class="idea-figure">
+  <img src="../assets/img/ideas/world-models/simulated-world.jpg" alt="Person wearing a headset overlooking a simulated landscape with floating structures, illustrating an internal model of a world" width="984" height="524" loading="lazy" decoding="async">
+  <figcaption>Concept image: a world model as an internal, simulatable environment — useful for prediction and planning before acting in the real world.</figcaption>
+</figure>
+
 ## The Problem
 
 Today's AI systems have limitations when reasoning about dynamic environments.
