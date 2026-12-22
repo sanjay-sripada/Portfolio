@@ -12,8 +12,8 @@
       "differentiation": "Core principle: AI should get better at helping you while you get better at doing the work yourself — not dependency by default. No new foundation model; intelligence comes from memory, orchestration, feedback loops, and rigorous evaluation (acceptance rate, cross-model transfer, independent task performance). Privacy and user control (view, correct, delete memories; opt out of learning) are architectural requirements, not settings footnotes.",
       "links": [
         {
-          "label": "Full HLD (Google Doc)",
-          "href": "https://docs.google.com/document/d/1zPlGJ_0wWXcoLSXtmGzG45tdkXK1KqTqxzuX_-dFzG8/preview"
+          "label": "Personal Intelligence Platform (Notion)",
+          "href": "https://app.notion.com/p/Personal-Intelligence-Platform-b21fabd050d482c187f08104569a31c7"
         }
       ]
     },
@@ -29,8 +29,8 @@
       "differentiation": "Hardware-agnostic software layer — not competing with Neuralink-style manufacturing. Focus on integration, intent classification, contextual AI, personalization, and agentic execution with confidence thresholds. Initial market is research infrastructure and assistive use cases; validation runs on public EEG datasets and small command sets before platform scale. Ethics by design: explicit consent, no “reading thoughts,” local processing where possible, and independent review.",
       "links": [
         {
-          "label": "Concept doc (Google Doc)",
-          "href": "https://docs.google.com/document/d/1HvKAabilm9iIVp7QpDgfeIT9512HdUcs7sPq4v-zUGc/preview"
+          "label": "Thought-Driven Computing (Notion)",
+          "href": "https://app.notion.com/p/Thought-Driven-Computing-270fabd050d4824da347019d6b0aa83e"
         }
       ]
     },
@@ -46,8 +46,8 @@
       "differentiation": "Research bet on object-centric, spatial, and causal learning — predictive and intervention-aware — with explicit uncertainty and long-horizon evaluation (physical plausibility, planning success, calibration). Moves the goal from “describe the world” to “maintain and update a useful internal model of how it works,” with experiments on state prediction, collisions, action branching, multi-step rollouts, and environment transfer.",
       "links": [
         {
-          "label": "Research & architecture doc (Google Doc)",
-          "href": "https://docs.google.com/document/d/1HAB44sgkpry7EpgaVfzt7nwTxcurKV6meU-g5r6OmHQ/preview"
+          "label": "World Models (Notion)",
+          "href": "https://app.notion.com/p/World-Models-e1afabd050d4837da38f017abf6ce192"
         }
       ]
     },
@@ -63,8 +63,8 @@
       "differentiation": "Pairs with the World Models research line — prediction lives upstream; this stack owns closed-loop execution, language-to-skill translation, and deployment metrics (task completion, collision rate, recovery, human intervention). Roadmap: sim environment → perception → manipulation → language tasks → RL/imitation → hardware integration and safety certification mindset.",
       "links": [
         {
-          "label": "Research & architecture doc (Google Doc)",
-          "href": "https://docs.google.com/document/d/1eLL7vmtX46zn7vxmd9r4p07JI5a0KHedOTmPd5pvbNs/preview"
+          "label": "Physical AI & Robotics (Notion)",
+          "href": "https://app.notion.com/p/Physical-AI-Robotics-91afabd050d482f7a201010af4a71a5c"
         }
       ]
     },
@@ -80,8 +80,8 @@
       "differentiation": "Infrastructure thesis, not a single algorithm: update approval, reversible model registry, and explicit retention metrics (forgetting rate, forward/backward transfer). Connects upward to Personal Intelligence (preference/memory loops) and outward to world models and physical agents (M11 in the doc). Experiments start with sequential tasks, replay vs. no replay, EWC, incremental classes, external fact memory, and gated deployments.",
       "links": [
         {
-          "label": "Research & architecture doc (Google Doc)",
-          "href": "https://docs.google.com/document/d/1l9E9wt4rLK8Rn-ONTUsKZWv5JnPMzVOajoJNGmlOXus/preview"
+          "label": "Continual Learning (Notion)",
+          "href": "https://app.notion.com/p/Continual-Learning-8dafabd050d48290bfd381195b4ccc93"
         }
       ]
     }
