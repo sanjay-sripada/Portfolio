@@ -1,5 +1,5 @@
 (() => {
-  const { STATUS_LABELS, escapeHtml, ideasBase } = window.IdeaCommon;
+  const { STATUS_LABELS, escapeHtml, ideasBase, ideaCoverSrc } = window.IdeaCommon;
 
   const loadMarked = () =>
     new Promise((resolve, reject) => {
@@ -50,6 +50,28 @@
     if (canonical && idea.slug) {
       canonical.href = `https://sanjay-sripada.vercel.app/ideas/${idea.slug}.html`;
     }
+    const relPath = idea.cover || (idea.slug ? `assets/img/ideas/${idea.slug}/cover.jpg` : "");
+    if (relPath) {
+      const abs = `https://sanjay-sripada.vercel.app/${relPath.replace(/^\//, "")}`;
+      let og = document.querySelector('meta[property="og:image"]');
+      if (!og) {
+        og = document.createElement("meta");
+        og.setAttribute("property", "og:image");
+        document.head.appendChild(og);
+      }
+      og.content = abs;
+    }
+  };
+
+  const renderCover = (idea) => {
+    const src = ideaCoverSrc(idea);
+    if (!src) return "";
+    const alt = `${idea.title || "Idea"} cover illustration`;
+    return `
+      <figure class="idea-detail-cover">
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" width="1280" height="720" loading="eager" decoding="async">
+      </figure>
+    `;
   };
 
   const renderPager = (index, total) => {
@@ -68,16 +90,17 @@
     `;
   };
 
-  const renderHeader = (idea, index) => {
-    const num = String(index + 1).padStart(2, "0");
-    const status = STATUS_LABELS[idea.status] || idea.status || "Idea";
+  const renderHeader = (idea) => {
+    const statusKey = idea.status || "exploring";
+    const status = STATUS_LABELS[statusKey] || idea.status || "Idea";
+    const category = idea.category || "Startup idea";
     return `
       <header class="idea-detail-head">
-        <div>
-          <p class="kicker">${num} · ${escapeHtml(idea.category || "Startup idea")}</p>
-          <h1>${escapeHtml(idea.title)}</h1>
+        <div class="idea-post-meta">
+          <span class="status status-${escapeHtml(statusKey)}">${escapeHtml(status)}</span>
+          <span class="idea-post-byline">${escapeHtml(category)}</span>
         </div>
-        <span class="status status-${escapeHtml(idea.status || "exploring")}">${escapeHtml(status)}</span>
+        <h1>${escapeHtml(idea.title)}</h1>
       </header>
     `;
   };
@@ -150,7 +173,7 @@
       bodyHtml = renderFallbackBody(idea);
     }
 
-    root.innerHTML = `${renderHeader(idea, index)}${bodyHtml}${renderPager(index, ideas.length)}`;
+    root.innerHTML = `${renderCover(idea)}${renderHeader(idea)}${bodyHtml}${renderPager(index, ideas.length)}`;
   };
 
   if (document.readyState === "loading") {

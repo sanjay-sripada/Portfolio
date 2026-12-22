@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 920" role="img" aria-labelledby="tdc-arch-title tdc-arch-desc">
+  <title id="tdc-arch-title">Thought-Driven Computing system architecture</title>
+  <desc id="tdc-arch-desc">Flow from human intention through neural acquisition, processing, intent recognition, AI interpretation, personalization, safety, execution, and feedback.</desc>
+  <defs>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7f1"/>
+      <stop offset="100%" stop-color="#f0e8db"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#143028"/>
+    </marker>
+  </defs>
+  <style>
+    .b { fill: url(#box); stroke: #143028; stroke-width: 1.5; }
+    .t { font: 600 13px Sora, system-ui, sans-serif; fill: #143028; }
+    .s { font: 400 11px Sora, system-ui, sans-serif; fill: #5c5348; }
+    .l { stroke: #143028; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    .fb { stroke: #a67c42; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; marker-end: url(#arrow); }
+  </style>
+  <!-- layers -->
+  <g>
+    <rect class="b" x="60" y="24" width="400" height="56" rx="8"/>
+    <text class="t" x="260" y="48" text-anchor="middle">Human intention</text>
+    <text class="s" x="260" y="66" text-anchor="middle">Deliberate, user-authorized goals</text>
+    <line class="l" x1="260" y1="80" x2="260" y2="98"/>
+    <rect class="b" x="60" y="98" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="122" text-anchor="middle">1 · Neural signal acquisition</text>
+    <text class="s" x="260" y="140" text-anchor="middle">EEG / non-invasive BCI · sampling · quality</text>
+    <line class="l" x1="260" y1="166" x2="260" y2="184"/>
+    <rect class="b" x="60" y="184" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="208" text-anchor="middle">2 · Signal processing</text>
+    <text class="s" x="260" y="226" text-anchor="middle">Filter · artifacts · features · windows</text>
+    <line class="l" x1="260" y1="252" x2="260" y2="270"/>
+    <rect class="b" x="60" y="270" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="294" text-anchor="middle">3 · Neural intent recognition</text>
+    <text class="s" x="260" y="312" text-anchor="middle">ML models · predefined commands · confidence</text>
+    <line class="l" x1="260" y1="338" x2="260" y2="356"/>
+    <rect class="b" x="60" y="356" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="380" text-anchor="middle">4 · AI intent interpretation</text>
+    <text class="s" x="260" y="398" text-anchor="middle">Structured intent · context · no invented commands</text>
+    <line class="l" x1="260" y1="424" x2="260" y2="442"/>
+    <rect class="b" x="60" y="442" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="466" text-anchor="middle">5 · Personalization</text>
+    <text class="s" x="260" y="484" text-anchor="middle">Calibration · cross-session · feedback loops</text>
+    <line class="l" x1="260" y1="510" x2="260" y2="528"/>
+    <rect class="b" x="60" y="528" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="552" text-anchor="middle">6 · Safety &amp; permissions</text>
+    <text class="s" x="260" y="570" text-anchor="middle">Thresholds · confirm · stop · revoke</text>
+    <line class="l" x1="260" y1="596" x2="260" y2="614"/>
+    <rect class="b" x="60" y="614" width="400" height="68" rx="8"/>
+    <text class="t" x="260" y="638" text-anchor="middle">7 · Execution</text>
+    <text class="s" x="260" y="656" text-anchor="middle">OS · assistants · agents · devices · robotics</text>
+    <line class="l" x1="260" y1="682" x2="260" y2="700"/>
+    <rect class="b" x="60" y="700" width="400" height="56" rx="8"/>
+    <text class="t" x="260" y="724" text-anchor="middle">Feedback to human</text>
+    <text class="s" x="260" y="742" text-anchor="middle">Outcomes · errors · UI confirmation</text>
+    <!-- feedback loop -->
+    <path class="fb" d="M 460 728 C 490 728, 500 400, 460 380"/>
+    <text class="s" x="488" y="560" transform="rotate(90 488 560)">Calibration feedback</text>
+  </g>
+</svg>

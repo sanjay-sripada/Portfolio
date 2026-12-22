@@ -2,6 +2,7 @@
   "ideas": [
     {
       "slug": "personal-intelligence-platform",
+      "cover": "assets/img/ideas/personal-intelligence-platform/cover.jpg",
       "title": "Personal Intelligence Platform",
       "category": "Personal intelligence infrastructure",
       "status": "validating",
@@ -13,6 +14,7 @@
     },
     {
       "slug": "thought-driven-computing",
+      "cover": "assets/img/ideas/thought-driven-computing/cover.jpg",
       "title": "Thought-Driven Computing",
       "category": "Human–AI interaction · BCI",
       "status": "exploring",
@@ -24,6 +26,7 @@
     },
     {
       "slug": "world-models",
+      "cover": "assets/img/ideas/world-models/cover.jpg",
       "title": "World Models",
       "category": "Physical AI · research",
       "status": "exploring",
@@ -35,6 +38,7 @@
     },
     {
       "slug": "physical-ai-robotics",
+      "cover": "assets/img/ideas/physical-ai-robotics/cover.jpg",
       "title": "Physical AI & Robotics",
       "category": "Physical AI · robotics",
       "status": "exploring",
@@ -46,6 +50,7 @@
     },
     {
       "slug": "continual-learning",
+      "cover": "assets/img/ideas/continual-learning/cover.jpg",
       "title": "Continual Learning",
       "category": "ML systems · lifelong AI",
       "status": "exploring",

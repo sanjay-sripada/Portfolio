@@ -22,10 +22,18 @@
     return `ideas/${slug}.html`;
   };
 
+  const ideaCoverSrc = (idea) => {
+    if (!idea) return "";
+    const rel = idea.cover || (idea.slug ? `assets/img/ideas/${idea.slug}/cover.jpg` : "");
+    if (!rel) return "";
+    return `${ideasBase()}${rel}`;
+  };
+
   window.IdeaCommon = {
     STATUS_LABELS,
     escapeHtml,
     ideaPageHref,
+    ideaCoverSrc,
     ideasBase,
   };
 })();

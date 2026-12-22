@@ -1,23 +1,53 @@
 (() => {
-  const { STATUS_LABELS, escapeHtml, ideaPageHref } = window.IdeaCommon;
+  const { STATUS_LABELS, escapeHtml, ideaPageHref, ideasBase, ideaCoverSrc } = window.IdeaCommon;
 
-  const renderPreviewCard = (idea, index) => {
+  const renderCover = (idea, index) => {
+    const src = ideaCoverSrc(idea);
+    if (src) {
+      const alt = `${idea.title || "Idea"} cover illustration`;
+      const fallback = escapeHtml(`${ideasBase()}assets/img/ideas/${idea.slug}/cover.jpg`);
+      return `<div class="idea-post-cover"><img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" width="1280" height="720" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){return}this.dataset.fallback=1;this.src='${fallback}'"></div>`;
+    }
     const num = String(index + 1).padStart(2, "0");
-    const status = STATUS_LABELS[idea.status] || idea.status || "Idea";
-    const href = escapeHtml(ideaPageHref(idea.slug || ""));
+    return `<div class="idea-post-cover idea-post-cover-placeholder" aria-hidden="true"><span>${num}</span></div>`;
+  };
+
+  const renderMeta = (idea) => {
+    const statusKey = idea.status || "exploring";
+    const status = STATUS_LABELS[statusKey] || idea.status || "Idea";
+    const category = idea.category || "Startup idea";
     return `
-      <article class="idea-card">
-        <div class="idea-card-head">
-          <span class="idea-idx">${num}</span>
-          <span class="status status-${escapeHtml(idea.status || "exploring")}">${escapeHtml(status)}</span>
-        </div>
-        <h3><a href="${href}">${escapeHtml(idea.title)}</a></h3>
-        <p class="idea-category">${escapeHtml(idea.category || "")}</p>
-        <p class="idea-pitch">${escapeHtml(idea.pitch || "")}</p>
-        <p class="idea-problem-label">Problem</p>
-        <p class="idea-problem-teaser">${escapeHtml(idea.problem || "")}</p>
-        <a class="idea-more" href="${href}">Read more →</a>
+      <div class="idea-post-meta">
+        <span class="status status-${escapeHtml(statusKey)}">${escapeHtml(status)}</span>
+        <span class="idea-post-byline">${escapeHtml(category)}</span>
+      </div>
+    `;
+  };
+
+  const renderPost = (idea, index) => {
+    const href = escapeHtml(ideaPageHref(idea.slug || ""));
+    const excerpt = escapeHtml(idea.pitch || idea.problem || "");
+    return `
+      <article class="idea-post">
+        <a class="idea-post-link" href="${href}">
+          ${renderCover(idea, index)}
+          <div class="idea-post-body">
+            ${renderMeta(idea)}
+            <h2 class="idea-post-title">${escapeHtml(idea.title)}</h2>
+            <p class="idea-post-excerpt">${excerpt}</p>
+            <span class="idea-post-cta">Read more</span>
+          </div>
+        </a>
       </article>
+    `;
+  };
+
+  const renderFeed = (ideas) => {
+    if (!ideas.length) return renderEmpty();
+    return `
+      <div class="ideas-feed">
+        ${ideas.map((idea, i) => renderPost(idea, i)).join("")}
+      </div>
     `;
   };
 
@@ -30,7 +60,7 @@
 
     let ideas = [];
     try {
-      const base = document.body.dataset.ideasBase || "";
+      const base = ideasBase();
       const res = await fetch(`${base}assets/data/ideas.json`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
@@ -44,14 +74,8 @@
 
     roots.forEach((root) => {
       const limit = Number(root.dataset.limit || ideas.length);
-
-      if (ideas.length === 0) {
-        root.innerHTML = renderEmpty();
-        return;
-      }
-
       const list = ideas.slice(0, limit);
-      root.innerHTML = `<div class="ideas-grid">${list.map(renderPreviewCard).join("")}</div>`;
+      root.innerHTML = list.length ? renderFeed(list) : renderEmpty();
     });
   };
 
