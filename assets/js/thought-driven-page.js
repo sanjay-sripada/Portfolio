@@ -6,6 +6,7 @@
     { href: "#evolution", label: "HCI" },
     { href: "#problem", label: "Problem" },
     { href: "#bci-scope", label: "BCI" },
+    { href: "#communication", label: "Communication" },
     { href: "#architecture", label: "Architecture" },
     { href: "#scenario", label: "Example" },
     { href: "#use-cases", label: "Use cases" },

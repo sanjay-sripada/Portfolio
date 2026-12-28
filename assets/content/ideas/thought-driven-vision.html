@@ -6,11 +6,13 @@
     <p class="tdc-lead">What if interacting with computers did not always require typing, touching, or speaking?</p>
     <p>Thought-Driven Computing explores how brain-computer interfaces and artificial intelligence could work together to translate <strong>deliberate</strong> human intentions into meaningful interactions with computers, applications, and connected devices.</p>
     <p>The goal is not unrestricted thought reading. It is to develop reliable systems that recognize intentional neural activity, understand context, and help people interact with technology more naturally.</p>
+    <p>The first research wedge is <strong>accessibility and communication</strong>: helping people who cannot reliably type, speak, or point still compose messages, navigate, and request help through deliberate neural selections.</p>
     <h3>Concept pillars</h3>
     <div class="tdc-pill-row" aria-label="Concept pillars">
       <span class="tdc-pill">Neural interfaces</span>
       <span class="tdc-pill">Intent recognition</span>
       <span class="tdc-pill">Contextual AI</span>
+      <span class="tdc-pill">Assistive communication</span>
     </div>
     <figure class="tdc-figure">
       <img src="../assets/img/ideas/thought-driven-computing/cover.jpg" alt="Conceptual illustration: a person wearing an EEG headset, neural signals flowing toward a landscape path — thought-driven interaction" width="1280" height="720" loading="eager" decoding="async">
@@ -49,6 +51,7 @@
       <strong>Central question</strong>
       Can computing move from requiring people to operate interfaces toward systems that understand deliberate, authorized human intentions?
     </div>
+    <p>For many people, the most urgent version of that question is communication: composing a message, asking for help, or joining a conversation when speech, typing, and pointing are unavailable or unreliable. That accessibility path is developed in the <a href="#communication">communication research direction</a> below.</p>
   </section>
 
   <section class="tdc-section" id="bci-scope">
@@ -78,6 +81,57 @@
       <img src="../assets/img/ideas/thought-driven-computing/bci-research-session.jpg" alt="Research participant wearing a non-invasive BCI headset while viewing neural activity on a monitor" width="996" height="550" loading="lazy" decoding="async">
       <figcaption>Conceptual BCI research setup: non-invasive sensing plus on-screen neural visualization. Illustration, not a system built for this portfolio.</figcaption>
     </figure>
+  </section>
+
+  <section class="tdc-section" id="communication">
+    <p class="tdc-eyebrow">Research direction</p>
+    <h2>Accessibility and communication</h2>
+    <p>Thought-Driven Computing is a general interaction vision. The first place it can matter is assistive communication: restoring a reliable way to say something, ask for help, or control a conversation when conventional input is limited.</p>
+    <p>This is an extension of the existing architecture, not a separate product claim. The same rules still apply: deliberate intent, confidence thresholds, confirmation, and no assumption that neural activity equals consent.</p>
+
+    <h3>Who this is for</h3>
+    <ul>
+      <li>People with severe motor impairment who cannot use a keyboard, mouse, or touchscreen reliably.</li>
+      <li>People with speech impairment or anarthria who still need a digital way to communicate.</li>
+      <li>Clinicians, caregivers, and AAC users who already rely on eye-gaze, switch scanning, or partner-assisted selection.</li>
+      <li>BCI researchers studying spelling, selection, and speech-decoding paradigms.</li>
+    </ul>
+
+    <h3>What already exists</h3>
+    <div class="tdc-compare">
+      <div class="tdc-compare-col">
+        <h3>Current assistive communication</h3>
+        <p><span class="tdc-tag tdc-tag-demo">In use today</span> Eye-gaze typing, switch scanning, and partner-assisted communication boards.</p>
+        <p><span class="tdc-tag tdc-tag-demo">Demonstrated in research</span> EEG spellers such as the P300 matrix, where attention to a flashing character is decoded as a selection.</p>
+        <p><span class="tdc-tag tdc-tag-emerge">Emerging research</span> Invasive speech neuroprostheses that decode attempted speech into text in small clinical studies.</p>
+      </div>
+      <div class="tdc-compare-col">
+        <h3>Proposed extension</h3>
+        <p><span class="tdc-tag tdc-tag-proposed">Proposed direction</span> Use a small set of deliberate neural selections to drive an AAC interface: choose, confirm, undo, speak, request help.</p>
+        <p><span class="tdc-tag tdc-tag-proposed">Proposed direction</span> Let contextual AI suggest completions only after a user selection, and only if the person accepts the suggestion.</p>
+        <p><span class="tdc-tag tdc-tag-vision">Long-term vision</span> Richer intentional communication, including speech decoding where the hardware and evidence support it — still gated by confirmation and consent.</p>
+        <p class="tdc-note">EEG selection and invasive speech decoding are different scientific problems. This page does not treat them as interchangeable.</p>
+      </div>
+    </div>
+
+    <h3>Design principles for a communication path</h3>
+    <ul>
+      <li><strong>Selection before generation.</strong> The person chooses. A language model may suggest; it may not author the message.</li>
+      <li><strong>Confirm before speak or send.</strong> Preview the composed text before speech synthesis or delivery.</li>
+      <li><strong>Always-available correction.</strong> Undo, cancel, and “that was not me” must be first-class commands.</li>
+      <li><strong>Small command set first.</strong> Start with select, confirm, cancel, and help — not open-ended thought-to-sentence decoding on EEG.</li>
+      <li><strong>Respect existing AAC.</strong> Neural input should be able to sit beside eye-gaze or switches, not demand that those tools disappear.</li>
+    </ul>
+
+    <figure class="tdc-figure tdc-figure-arch">
+      <img src="../assets/img/ideas/thought-driven-computing/communication-stack.svg" alt="Assistive communication path: deliberate intent, neural selection decode, AAC interface, optional language suggestions, confirmation, output, and correction feedback" width="520" height="680" loading="lazy" decoding="async">
+      <figcaption>Communication extension of the main stack: neural selection → AAC state → optional suggestions → confirm → text or speech → correction. Research diagram, not a clinical device.</figcaption>
+    </figure>
+
+    <div class="tdc-callout">
+      <strong>What this is not</strong>
+      This is not a claim that EEG can already restore conversational speech, and it is not unrestricted access to private thoughts. Communication research here starts with authorized selections and careful evaluation of errors, fatigue, and false activations.
+    </div>
   </section>
 
   <section class="tdc-section" id="architecture">
@@ -120,6 +174,21 @@
         </details>
       </div>
     </div>
+    <h3>Communication output path</h3>
+    <p>The seven layers above stay in place. For assistive communication, execution can target an AAC surface instead of a desktop action: compose text, preview it, then speak or send only after confirmation. Language-model suggestions remain optional and user-gated. The dedicated flow is shown in the <a href="#communication">communication section</a>.</p>
+    <div class="tdc-arch-details">
+      <details>
+        <summary>Communication extension · AAC execution</summary>
+        <div class="tdc-arch-body">
+          <ul>
+            <li>Map recognized selections onto AAC actions: move, select, confirm, undo, speak, help</li>
+            <li>Keep an idle / reject class so rest or noise does not type a character</li>
+            <li>Show the evolving message and require an explicit confirm before speech or send</li>
+            <li>Log corrections so later calibration can reduce false selections</li>
+          </ul>
+        </div>
+      </details>
+    </div>
   </section>
 
   <section class="tdc-section" id="scenario">
@@ -144,6 +213,17 @@
       <img src="../assets/img/ideas/thought-driven-computing/scenario-flow.jpg" alt="Intention to action sequence: person, EEG cap, neural waveforms, recognition, AI interpretation, safety gate, computer action, and feedback" width="1280" height="720" loading="lazy" decoding="async">
       <figcaption>Conceptual sequence: intention → sensing → recognition → interpretation → safety → action → feedback. Not a working prototype.</figcaption>
     </figure>
+    <h3>Communication example</h3>
+    <p class="tdc-note"><strong>Not a working prototype.</strong> A second sequence for the accessibility path: composing a short message.</p>
+    <ol class="tdc-steps">
+      <li>A person wants to say <strong>“Please call my sister.”</strong> They cannot type or speak reliably.</li>
+      <li>The AAC interface presents letters or stored phrases. The person makes deliberate selections.</li>
+      <li>The BCI records the selection window; processing and classification return a choice plus confidence.</li>
+      <li>If confidence is low, the interface asks again or offers undo — it does not guess a different sentence.</li>
+      <li>Optional language suggestions may appear. The person accepts or ignores them.</li>
+      <li>The full message is previewed. Speech synthesis or send happens only after confirm.</li>
+      <li>If the output is wrong, cancel and correction feed the next calibration cycle.</li>
+    </ol>
   </section>
 
   <section class="tdc-section" id="use-cases">
@@ -151,7 +231,7 @@
     <h2>Potential applications</h2>
     <p>All examples below are <strong>potential</strong> future uses — not current capabilities of this project.</p>
     <div class="tdc-cards">
-      <article class="tdc-card"><h3>Accessibility</h3><p>Alternative computer control, assistive communication, environmental control, greater digital independence for people with severe motor limitations.</p><span class="tdc-potential">Potential application</span></article>
+      <article class="tdc-card"><h3>Accessibility</h3><p>Alternative computer control, assistive communication, environmental control, greater digital independence for people with severe motor limitations. The communication path is expanded in the <a href="#communication">accessibility and communication</a> section.</p><span class="tdc-potential">Potential application</span></article>
       <article class="tdc-card"><h3>Personal computing</h3><p>Reduced friction for hands-free workflows; contextual AI that responds to intentional commands rather than constant prompting.</p><span class="tdc-potential">Potential application</span></article>
       <article class="tdc-card"><h3>AI agents</h3><p>Initiating or approving agent tasks via deliberate commands; human-in-the-loop for consequential steps.</p><span class="tdc-potential">Potential application</span></article>
       <article class="tdc-card"><h3>Robotics &amp; devices</h3><p>Intent-driven control in assistive robotics, smart environments, and human–robot interaction research.</p><span class="tdc-potential">Potential application</span></article>
@@ -174,6 +254,8 @@
       <div class="tdc-challenge"><h4>Real-time latency</h4><p><em>Why hard:</em> windows + inference must finish within interaction budgets. <em>Why it matters:</em> usability. <em>Approaches:</em> edge processing, optimized pipelines, async confirm for slow paths.</p></div>
       <div class="tdc-challenge"><h4>Fatigue &amp; cognitive load</h4><p><em>Why hard:</em> sustained mental tasks tire users. <em>Why it matters:</em> session length and equity. <em>Approaches:</em> rest breaks, mixed modalities, adaptive difficulty.</p></div>
       <div class="tdc-challenge"><h4>Privacy &amp; security</h4><p><em>Why hard:</em> neural data is sensitive; breaches are high impact. <em>Why it matters:</em> consent and regulation. <em>Approaches:</em> minimization, encryption, local processing, retention limits.</p></div>
+      <div class="tdc-challenge"><h4>Communication rate &amp; error recovery</h4><p><em>Why hard:</em> selection BCIs are slower than speech or typing, and a single false character can change meaning. <em>Why it matters:</em> conversation fails if correction is slower than composition. <em>Approaches:</em> undo-first UI, phrase boards, confirm-before-speak, measure characters per minute with corrections included.</p></div>
+      <div class="tdc-challenge"><h4>AAC integration</h4><p><em>Why hard:</em> users may already rely on eye-gaze, switches, or caregiver support. <em>Why it matters:</em> a neural add-on that ignores those workflows will not be used. <em>Approaches:</em> treat BCI as one input modality beside existing AAC, with shared confirm/cancel semantics.</p></div>
     </div>
   </section>
 
@@ -182,11 +264,11 @@
     <h2>Research &amp; development roadmap</h2>
     <p>Proposed phases for my own learning and experimentation. Statuses reflect this portfolio — not a company roadmap.</p>
     <div class="tdc-roadmap">
-      <article class="tdc-roadmap-phase" id="phase-1"><div class="tdc-phase-head"><h3>Phase 1 — Research foundation</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Study BCI fundamentals; literature review; public EEG datasets; motor imagery &amp; ERP basics; MNE-Python and MOABB exploration.</p><p><strong>Deliverable:</strong> Research notes and dataset familiarity.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-2"><div class="tdc-phase-head"><h3>Phase 2 — First offline prototype</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Left- vs-right motor imagery on a public dataset; preprocessing; baseline classifier; held-out evaluation; false activations and cross-session checks.</p><p><strong>Deliverable:</strong> Offline EEG classification experiment.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-3"><div class="tdc-phase-head"><h3>Phase 3 — Real-time interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Compatible EEG hardware; streaming pipeline; predefined command recognition; simple computer interaction demo.</p><p><strong>Deliverable:</strong> Real-time neural interaction prototype.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-4"><div class="tdc-phase-head"><h3>Phase 4 — AI intelligence layer</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Connect recognized commands to an interpreter; context; personalization; permission and confirmation; reliability evaluation.</p><p><strong>Deliverable:</strong> Experimental neural-to-AI integration.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-5"><div class="tdc-phase-head"><h3>Phase 5 — Expanded interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Additional command categories; adaptive models; application integrations; agent and robotics explorations as research permits.</p><p><strong>Deliverable:</strong> Expanded research platform.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-1"><div class="tdc-phase-head"><h3>Phase 1 — Research foundation</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Study BCI fundamentals; literature review; public EEG datasets; motor imagery &amp; ERP basics; MNE-Python and MOABB exploration.</p><p><strong>Communication addition:</strong> Review P300/SSVEP spellers, AAC workflows, and speech-neuroprosthesis literature as a separate evidence track.</p><p><strong>Deliverable:</strong> Research notes and dataset familiarity.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-2"><div class="tdc-phase-head"><h3>Phase 2 — First offline prototype</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Left- vs-right motor imagery on a public dataset; preprocessing; baseline classifier; held-out evaluation; false activations and cross-session checks.</p><p><strong>Communication addition:</strong> If a public ERP/speller dataset is suitable, run an offline selection experiment with an explicit reject/idle class.</p><p><strong>Deliverable:</strong> Offline EEG classification experiment.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-3"><div class="tdc-phase-head"><h3>Phase 3 — Real-time interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Compatible EEG hardware; streaming pipeline; predefined command recognition; simple computer interaction demo.</p><p><strong>Communication addition:</strong> Drive a minimal AAC board — select, confirm, undo, speak — from recognized commands only.</p><p><strong>Deliverable:</strong> Real-time neural interaction prototype.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-4"><div class="tdc-phase-head"><h3>Phase 4 — AI intelligence layer</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Connect recognized commands to an interpreter; context; personalization; permission and confirmation; reliability evaluation.</p><p><strong>Communication addition:</strong> Offer optional, user-gated phrase suggestions; never auto-send or auto-speak a completed message.</p><p><strong>Deliverable:</strong> Experimental neural-to-AI integration.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-5"><div class="tdc-phase-head"><h3>Phase 5 — Expanded interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Additional command categories; adaptive models; application integrations; agent and robotics explorations as research permits.</p><p><strong>Communication addition:</strong> Explore caregiver review, phrase libraries, and coexistence with eye-gaze or switch input as research permits.</p><p><strong>Deliverable:</strong> Expanded research platform.</p></article>
     </div>
   </section>
 
@@ -199,6 +281,7 @@
       <li>Safety: false activation rate, unintended command rate under idle conditions.</li>
       <li>Robustness: cross-session and cross-user generalization (where applicable).</li>
       <li>Usability: inference latency, calibration time, task completion, subjective comfort/trust.</li>
+      <li>Communication: selection accuracy, characters per minute, information transfer rate, undo/correction rate, time-to-message, and confirm-before-speak success.</li>
     </ul>
     <div class="tdc-callout">
       <strong>Why accuracy alone is insufficient</strong>
@@ -215,6 +298,7 @@
       <li>Data minimization, encryption, secure storage; local processing where practical.</li>
       <li>No assumption that brain activity equals command or consent.</li>
       <li>Human approval for consequential or irreversible actions; immediate cancel and revoke.</li>
+      <li>Communication outputs — spoken or sent messages — require preview and confirmation; caregivers do not become silent authors of the person’s words.</li>
     </ul>
     <p><strong>The system should act on deliberate, authorized intentions — not simply on detected brain activity.</strong></p>
   </section>
@@ -229,6 +313,8 @@
     <p>Predictive models of environments and physics — relevant to robotics and simulation, not substitute for neural intent decoding.</p>
     <h3>Agentic AI</h3>
     <p>Planning and tool use — useful at the execution layer once intent is <em>explicitly</em> authorized through the safety gate.</p>
+    <h3>Assistive and augmentative communication</h3>
+    <p>AAC covers the tools people already use to communicate without reliable speech or typing: symbol boards, eye-gaze, switches, and speech-generating devices. Thought-Driven Computing should plug into that field as an additional input path, not replace clinical AAC practice.</p>
   </section>
 
   <section class="tdc-section" id="references">
@@ -242,6 +328,9 @@
       <li>Lotte et al. (2018). <em>A review of classification algorithms for EEG-based brain–computer interfaces.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/29432857/" rel="noopener noreferrer" target="_blank">PubMed</a></li>
       <li>Wimpff et al. (2023). <em>EEG-based brain–computer interfaces for motor imagery: systematic review.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/36907528/" rel="noopener noreferrer" target="_blank">PubMed</a> (EEG motor imagery overview)</li>
       <li>Schirrmeister et al. (2017). <em>Deep learning with convolutional neural networks for EEG decoding and visualization.</em> <a href="https://doi.org/10.1002/hbm.23730" rel="noopener noreferrer" target="_blank">Human Brain Mapping</a></li>
+      <li>Farwell &amp; Donchin (1988). <em>Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/2461285/" rel="noopener noreferrer" target="_blank">PubMed</a> — foundational P300 speller for locked-in communication.</li>
+      <li>Moses et al. (2021). <em>Neuroprosthesis for decoding speech in a paralyzed person with anarthria.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/34260835/" rel="noopener noreferrer" target="_blank">PubMed</a> · <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2027540" rel="noopener noreferrer" target="_blank">NEJM</a></li>
+      <li>Willett et al. (2023). <em>A high-performance speech neuroprosthesis.</em> <a href="https://www.nature.com/articles/s41586-023-06377-x" rel="noopener noreferrer" target="_blank">Nature</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37612500/" rel="noopener noreferrer" target="_blank">PubMed</a></li>
     </ul>
     <h3>Organizations (landscape)</h3>
     <ul class="tdc-ref-list">
@@ -264,6 +353,7 @@
     <p class="tdc-eyebrow">Long-term vision</p>
     <h2>A human-centered future of computing</h2>
     <p>Interfaces should augment human agency — not demand constant translation of intent into commands, and never treat neural activity as implicit consent. The goal is computing that meets people where they are: including researchers, clinicians, and users who need alternatives to conventional input.</p>
+    <p>For communication, that future is practical before it is cinematic: a person composes their own words, reviews them, and chooses when they are spoken or sent. Richer decoding can come later, and only with the same consent and correction guarantees.</p>
   </section>
 
   <section class="tdc-section" id="motivation">

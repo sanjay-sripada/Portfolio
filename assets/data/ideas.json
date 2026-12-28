@@ -18,7 +18,7 @@
       "title": "Thought-Driven Computing",
       "category": "Human–AI interaction · BCI",
       "status": "exploring",
-      "pitch": "Move from command-based computing to intention-based interaction — a neural intelligence layer that turns deliberate, user-authorized signals into safe AI actions.",
+      "pitch": "Move from command-based computing to intention-based interaction — a neural intelligence layer that turns deliberate, user-authorized signals into safe AI actions, starting with accessibility and communication.",
       "problem": "Every interface today forces you to translate intention into keystrokes, speech, or touch — friction between what you want and what the machine does. People with severe motor or speech impairments are locked out of conventional control. Worse, technology understands commands, not reliable deliberate intent from neural activity. Assistants still need repeated context; nothing closes the loop from brain to execution safely.",
       "audience": "First wedge: accessibility (communication, navigation, environmental control) and BCI research labs. Later: AI/OS vendors, robotics, and anyone building the next human–machine interface — not consumers replacing keyboards on day one.",
       "solution": "A Neural Intelligence Platform that wires BCI hardware to AI without building implants: signal acquisition (EEG-first), processing and calibration, intent recognition for predefined commands (select, confirm, navigate, request help), an AI reasoning layer for context and structured actions, personal adaptation from authorized feedback, and a safety layer with confirmation for sensitive steps. Architecture keeps neural interpretation separate from LLM reasoning so spurious patterns never become instructions.",

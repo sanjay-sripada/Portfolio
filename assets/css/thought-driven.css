@@ -90,6 +90,12 @@ body.ideas-blog .idea-pager {
   color: var(--tdc-accent);
 }
 
+.tdc-section p a,
+.tdc-card a {
+  color: var(--forest);
+  border-bottom: 1px solid var(--gold);
+}
+
 .tdc-lead,
 .tdc-section > p {
   color: var(--tdc-muted);
