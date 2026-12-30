@@ -1,6 +1,6 @@
 /* Thought-Driven Computing — research vision page */
 body.tdc-vision {
-  --ideas-col: min(52rem, calc(100% - 2.5rem));
+  --research-col: min(52rem, calc(100% - 2.5rem));
   --tdc-ink: var(--ink);
   --tdc-muted: var(--muted);
   --tdc-accent: var(--forest);
@@ -15,7 +15,7 @@ body.tdc-vision {
   margin-bottom: 1.25rem;
 }
 
-body.ideas-blog .idea-pager {
+body.research-blog .idea-pager {
   position: static;
 }
 

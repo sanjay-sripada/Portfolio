@@ -1,10 +1,10 @@
 {
-  "ideas": [
+  "topics": [
     {
       "slug": "personal-intelligence-platform",
-      "cover": "assets/img/ideas/personal-intelligence-platform/cover.jpg",
+      "cover": "assets/img/research/personal-intelligence-platform/cover.jpg",
       "title": "Personal Intelligence Platform",
-      "category": "Personal intelligence infrastructure",
+      "category": "Personalization · prototype direction",
       "status": "validating",
       "pitch": "An adaptive layer between you and any foundation model — personal memory and preferences on one side, measurable human capability growth on the other.",
       "problem": "Today's assistants optimize for useful answers and finished tasks, but personal context stays fragmented across chats and providers. People re-explain background and goals, responses stay generic, and easy answers can reduce independent thinking. Almost no product measures whether you actually retain knowledge or solve similar problems without the model.",
@@ -14,7 +14,7 @@
     },
     {
       "slug": "thought-driven-computing",
-      "cover": "assets/img/ideas/thought-driven-computing/cover.jpg",
+      "cover": "assets/img/research/thought-driven-computing/cover.jpg",
       "title": "Thought-Driven Computing",
       "category": "Human–AI interaction · BCI",
       "status": "exploring",
@@ -26,7 +26,7 @@
     },
     {
       "slug": "world-models",
-      "cover": "assets/img/ideas/world-models/cover.jpg",
+      "cover": "assets/img/research/world-models/cover.jpg",
       "title": "World Models",
       "category": "Physical AI · research",
       "status": "exploring",
@@ -38,7 +38,7 @@
     },
     {
       "slug": "physical-ai-robotics",
-      "cover": "assets/img/ideas/physical-ai-robotics/cover.jpg",
+      "cover": "assets/img/research/physical-ai-robotics/cover.jpg",
       "title": "Physical AI & Robotics",
       "category": "Physical AI · robotics",
       "status": "exploring",
@@ -50,7 +50,7 @@
     },
     {
       "slug": "continual-learning",
-      "cover": "assets/img/ideas/continual-learning/cover.jpg",
+      "cover": "assets/img/research/continual-learning/cover.jpg",
       "title": "Continual Learning",
       "category": "ML systems · lifelong AI",
       "status": "exploring",

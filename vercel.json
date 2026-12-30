@@ -1,5 +1,8 @@
 {
   "redirects": [
-    { "source": "/ideas.html", "destination": "/ideas/", "permanent": true }
+    { "source": "/ideas.html", "destination": "/research/", "permanent": true },
+    { "source": "/ideas", "destination": "/research/", "permanent": true },
+    { "source": "/ideas/", "destination": "/research/", "permanent": true },
+    { "source": "/ideas/:path*", "destination": "/research/:path*", "permanent": true }
   ]
 }

@@ -1,5 +1,5 @@
 (() => {
-  const { STATUS_LABELS, escapeHtml, ideasBase } = window.IdeaCommon;
+  const { STATUS_LABELS, escapeHtml, researchBase, parseTopics } = window.IdeaCommon;
 
   const JUMP_LINKS = [
     { href: "#overview", label: "Overview" },
@@ -33,8 +33,8 @@
       document.head.appendChild(script);
     });
 
-  const setMeta = (idea) => {
-    const title = `${idea.title} · Research vision · Sanjay Sripada`;
+  const setMeta = (topic) => {
+    const title = `${topic.title} · Research vision · Sanjay Sripada`;
     document.title = title;
     const desc =
       "A research vision for connecting brain-computer interfaces with contextual AI — deliberate intentions, not unrestricted thought reading.";
@@ -47,9 +47,9 @@
     meta.content = desc;
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.href = "https://sanjay-sripada.vercel.app/ideas/thought-driven-computing.html";
+      canonical.href = "https://sanjay-sripada.vercel.app/research/thought-driven-computing.html";
     }
-    const relPath = idea.cover || `assets/img/ideas/${idea.slug}/cover.jpg`;
+    const relPath = topic.cover || `assets/img/research/${topic.slug}/cover.jpg`;
     const abs = `https://sanjay-sripada.vercel.app/${relPath.replace(/^\//, "")}`;
     let og = document.querySelector('meta[property="og:image"]');
     if (!og) {
@@ -68,15 +68,15 @@
     </nav>
   `;
 
-  const renderPager = (index, total, ideas) => {
-    const prev = index > 0 ? ideas[index - 1] : null;
-    const next = index < total - 1 ? ideas[index + 1] : null;
+  const renderPager = (index, total, topics) => {
+    const prev = index > 0 ? topics[index - 1] : null;
+    const next = index < total - 1 ? topics[index + 1] : null;
     const nav = (other, label) =>
       other ? `<a class="idea-pager-link" href="${escapeHtml(other.slug)}.html">${label}</a>` : "";
     return `
-      <nav class="idea-pager" aria-label="Other ideas">
+      <nav class="idea-pager" aria-label="Other research topics">
         ${nav(prev, `← ${escapeHtml(prev?.title || "Previous")}`)}
-        <a class="idea-pager-link idea-pager-all" href="index.html">All ideas</a>
+        <a class="idea-pager-link idea-pager-all" href="index.html">All research</a>
         ${nav(next, `${escapeHtml(next?.title || "Next")} →`)}
       </nav>
     `;
@@ -100,14 +100,14 @@
       loaded = true;
       root.textContent = "Loading extended notes…";
       try {
-        const res = await fetch(`${base}assets/content/ideas/thought-driven-computing.md`);
+        const res = await fetch(`${base}assets/content/research/thought-driven-computing.md`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const md = await res.text();
         const marked = await loadMarked();
         marked.setOptions({ gfm: true, breaks: false });
         root.innerHTML = marked.parse(md);
       } catch (err) {
-        root.innerHTML = `<p class="ideas-empty">Could not load extended notes. (${escapeHtml(err.message)})</p>`;
+        root.innerHTML = `<p class="research-empty">Could not load extended notes. (${escapeHtml(err.message)})</p>`;
       }
     });
   };
@@ -131,41 +131,41 @@
     const root = document.querySelector("[data-idea-detail-root]");
     if (!root) return;
     const slug = document.body.dataset.ideaSlug || "thought-driven-computing";
-    const base = ideasBase();
+    const base = researchBase();
 
-    let ideas = [];
+    let topics = [];
     try {
-      const res = await fetch(`${base}assets/data/ideas.json`);
+      const res = await fetch(`${base}assets/data/research.json`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      ideas = Array.isArray(data.ideas) ? data.ideas : [];
+      topics = parseTopics(data);
     } catch (err) {
-      root.innerHTML = `<p class="ideas-empty">Could not load idea metadata. (${escapeHtml(err.message)})</p>`;
+      root.innerHTML = `<p class="research-empty">Could not load research metadata. (${escapeHtml(err.message)})</p>`;
       return;
     }
 
-    const index = ideas.findIndex((i) => i.slug === slug);
-    const idea = index >= 0 ? ideas[index] : { slug, title: "Thought-Driven Computing" };
-    window.__ideasList = ideas;
-    setMeta(idea);
+    const index = topics.findIndex((i) => i.slug === slug);
+    const topic = index >= 0 ? topics[index] : { slug, title: "Thought-Driven Computing" };
+    window.__researchList = topics;
+    setMeta(topic);
 
     let visionHtml = "";
     try {
-      const vRes = await fetch(`${base}assets/content/ideas/thought-driven-vision.html`);
+      const vRes = await fetch(`${base}assets/content/research/thought-driven-vision.html`);
       if (!vRes.ok) throw new Error(`HTTP ${vRes.status}`);
       visionHtml = await vRes.text();
       visionHtml = visionHtml.replace(/src="\.\.\//g, `src="${base}`);
     } catch (err) {
-      root.innerHTML = `<p class="ideas-empty">Could not load research vision. (${escapeHtml(err.message)})</p>`;
+      root.innerHTML = `<p class="research-empty">Could not load research vision. (${escapeHtml(err.message)})</p>`;
       return;
     }
 
-    const statusKey = idea.status || "exploring";
-    const status = STATUS_LABELS[statusKey] || idea.status || "Exploring";
+    const statusKey = topic.status || "exploring";
+    const status = STATUS_LABELS[statusKey] || topic.status || "Exploring";
     const byline = `
       <div class="idea-post-meta tdc-byline">
         <span class="status status-${escapeHtml(statusKey)}">${escapeHtml(status)}</span>
-        <span class="idea-post-byline">${escapeHtml(idea.category || "Human–AI interaction · BCI")}</span>
+        <span class="idea-post-byline">${escapeHtml(topic.category || "Human–AI interaction · BCI")}</span>
       </div>
     `;
 
@@ -174,7 +174,7 @@
       renderJumpNav() +
       visionHtml +
       renderAppendix() +
-      renderPager(index, ideas.length, ideas);
+      renderPager(index, topics.length, topics);
 
     await loadAppendixMarkdown(base);
     highlightRoadmapOnScroll();

@@ -13,20 +13,27 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
 
-  const ideasBase = () => document.body?.dataset?.ideasBase ?? "";
+  const researchBase = () => document.body?.dataset?.researchBase ?? "";
 
-  /** URL to an idea detail page, relative to the current document. */
+  /** URL to a research topic detail page, relative to the current document. */
   const ideaPageHref = (slug) => {
-    const base = ideasBase();
+    const base = researchBase();
     if (base === "../") return `${slug}.html`;
-    return `ideas/${slug}.html`;
+    return `research/${slug}.html`;
   };
 
-  const ideaCoverSrc = (idea) => {
-    if (!idea) return "";
-    const rel = idea.cover || (idea.slug ? `assets/img/ideas/${idea.slug}/cover.jpg` : "");
+  const ideaCoverSrc = (topic) => {
+    if (!topic) return "";
+    const rel = topic.cover || (topic.slug ? `assets/img/research/${topic.slug}/cover.jpg` : "");
     if (!rel) return "";
-    return `${ideasBase()}${rel}`;
+    return `${researchBase()}${rel}`;
+  };
+
+  const parseTopics = (data) => {
+    if (!data || typeof data !== "object") return [];
+    if (Array.isArray(data.topics)) return data.topics;
+    if (Array.isArray(data.ideas)) return data.ideas;
+    return [];
   };
 
   window.IdeaCommon = {
@@ -34,6 +41,7 @@
     escapeHtml,
     ideaPageHref,
     ideaCoverSrc,
-    ideasBase,
+    researchBase,
+    parseTopics,
   };
 })();

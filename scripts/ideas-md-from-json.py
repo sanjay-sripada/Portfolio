@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Write assets/content/ideas/<slug>.md from ideas.json (summary seed). Replace with Notion exports."""
+"""Write assets/content/research/<slug>.md from research.json (summary seed). Replace with Notion exports."""
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IDEAS_JSON = ROOT / "assets/data/ideas.json"
-OUT_DIR = ROOT / "assets/content/ideas"
+IDEAS_JSON = ROOT / "assets/data/research.json"
+OUT_DIR = ROOT / "assets/content/research"
 
 SECTIONS = [
     ("The problem", "problem"),
@@ -18,7 +18,7 @@ SECTIONS = [
 def main() -> None:
     data = json.loads(IDEAS_JSON.read_text(encoding="utf-8"))
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for idea in data["ideas"]:
+    for idea in data.get("topics", data.get("ideas", [])):
         slug = idea["slug"]
         parts = []
         if idea.get("pitch"):

@@ -501,12 +501,12 @@ h2 {
 }
 
 /* Ideas — cream surface, individual cards */
-.ideas-blog {
+.research-blog {
   background: var(--cream);
   color: var(--ink);
 }
 
-.ideas-blog-bar {
+.research-blog-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -523,17 +523,17 @@ h2 {
   box-sizing: border-box;
 }
 
-body.ideas-blog[data-idea-slug] .ideas-blog-bar {
+body.research-blog[data-idea-slug] .research-blog-bar {
   padding-left: max(1.25rem, calc(50vw - 26rem));
   padding-right: max(1.25rem, calc(50vw - 26rem));
 }
 
-.ideas-blog-back,
-.ideas-blog-bar .ideas-blog-nav {
+.research-blog-back,
+.research-blog-bar .research-blog-nav {
   margin-left: auto;
 }
 
-.ideas-blog-brand {
+.research-blog-brand {
   font-family: "Fraunces", serif;
   font-weight: 650;
   font-size: 1.25rem;
@@ -541,18 +541,18 @@ body.ideas-blog[data-idea-slug] .ideas-blog-bar {
   letter-spacing: -0.02em;
 }
 
-.ideas-blog-back {
+.research-blog-back {
   font-size: 0.88rem;
   color: var(--muted);
   border-bottom: 1px solid var(--sand);
 }
 
-.ideas-blog-back:hover {
+.research-blog-back:hover {
   color: var(--forest);
   border-bottom-color: var(--gold);
 }
 
-.ideas-blog-nav {
+.research-blog-nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
@@ -560,30 +560,30 @@ body.ideas-blog[data-idea-slug] .ideas-blog-bar {
   font-size: 0.88rem;
 }
 
-.ideas-blog-nav a {
+.research-blog-nav a {
   color: var(--muted);
   border-bottom: 1px solid transparent;
 }
 
-.ideas-blog-nav a:hover,
-.ideas-blog-nav a[aria-current="page"] {
+.research-blog-nav a:hover,
+.research-blog-nav a[aria-current="page"] {
   color: var(--ink);
   border-bottom-color: var(--gold);
 }
 
-.ideas-blog-bar .menu {
+.research-blog-bar .menu {
   display: none;
 }
 
-body.ideas-blog {
-  --ideas-col: min(52rem, calc(100% - 2.5rem));
-  --ideas-grid: min(72rem, calc(100% - 2.5rem));
+body.research-blog {
+  --research-col: min(52rem, calc(100% - 2.5rem));
+  --research-grid: min(72rem, calc(100% - 2.5rem));
   background: var(--cream);
 }
 
-.ideas-blog-main {
+.research-blog-main {
   width: 100%;
-  max-width: var(--ideas-grid);
+  max-width: var(--research-grid);
   margin: 0 auto;
   padding: 2rem 1.25rem 4rem;
   box-sizing: border-box;
@@ -592,18 +592,18 @@ body.ideas-blog {
 
 .idea-case-article {
   width: 100%;
-  max-width: var(--ideas-col);
+  max-width: var(--research-col);
   margin: 0 auto;
   padding: 2rem 1.25rem 4.5rem;
   box-sizing: border-box;
   background: transparent;
 }
 
-.ideas-feed-head {
+.research-feed-head {
   margin-bottom: 1.75rem;
 }
 
-.ideas-feed-head h1 {
+.research-feed-head h1 {
   margin: 0;
   font-family: "Fraunces", serif;
   font-weight: 500;
@@ -611,19 +611,19 @@ body.ideas-blog {
   letter-spacing: -0.03em;
 }
 
-.ideas-feed-lead {
+.research-feed-lead {
   margin: 0.55rem 0 0;
   color: var(--muted);
   font-size: 0.98rem;
   line-height: 1.55;
 }
 
-.ideas-feed-lead a {
+.research-feed-lead a {
   color: var(--forest);
   border-bottom: 1px solid var(--gold);
 }
 
-.ideas-feed {
+.research-feed {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.15rem;
@@ -764,7 +764,7 @@ body.ideas-blog {
   border-bottom: 1px solid var(--sand);
 }
 
-.ideas-blog .lead,
+.research-blog .lead,
 .idea-case .lead,
 [data-idea-detail-root] .lead {
   max-width: none;
@@ -773,17 +773,17 @@ body.ideas-blog {
   margin: 0.85rem 0 1.15rem;
 }
 
-.ideas-blog-close {
+.research-blog-close {
   border-top: 0;
 }
 
-.ideas-close h2 {
+.research-close h2 {
   font-size: clamp(2.2rem, 5vw, 3.4rem);
   max-width: 16ch;
 }
 
 @media (max-width: 860px) {
-  .ideas-blog-bar .ideas-blog-nav {
+  .research-blog-bar .research-blog-nav {
     display: none;
     order: 3;
     flex-basis: 100%;
@@ -793,11 +793,11 @@ body.ideas-blog {
     padding-bottom: 0.35rem;
   }
 
-  .ideas-blog-nav.open {
+  .research-blog-nav.open {
     display: flex;
   }
 
-  .ideas-blog-bar .menu {
+  .research-blog-bar .menu {
     display: inline-flex;
     margin-left: auto;
     font-size: 0.88rem;
@@ -809,27 +809,27 @@ body.ideas-blog {
     cursor: pointer;
   }
 
-  .ideas-feed {
+  .research-feed {
     grid-template-columns: 1fr;
   }
 }
 
-.ideas-intro {
+.research-intro {
   max-width: 40rem;
   margin: 0.35rem 0 1.4rem;
   color: var(--muted);
 }
 
-.ideas-intro a {
+.research-intro a {
   color: var(--forest);
   border-bottom: 1px solid var(--gold);
 }
 
-.ideas-foot {
+.research-foot {
   margin: 1.25rem 0 0;
 }
 
-.ideas-foot a {
+.research-foot a {
   color: var(--forest);
   border-bottom: 1px solid var(--gold);
   font-size: 0.95rem;
@@ -852,7 +852,7 @@ body.ideas-blog {
 .status-building { border-color: var(--forest); color: var(--forest); background: #e8f0ec; }
 .status-parked { border-color: var(--sand); color: var(--muted); opacity: 0.85; }
 
-.ideas-empty {
+.research-empty {
   margin: 0;
   padding: 1.25rem 1.35rem;
   background: var(--paper);
@@ -860,14 +860,14 @@ body.ideas-blog {
   color: var(--muted);
 }
 
-.ideas-page .ideas-edit-note {
+.research-page .research-edit-note {
   font-size: 0.9rem;
   color: var(--muted);
   margin: 0 0 2rem;
   max-width: 42rem;
 }
 
-.ideas-page .ideas-edit-note .status { margin: 0 0.15rem; vertical-align: middle; }
+.research-page .research-edit-note .status { margin: 0 0.15rem; vertical-align: middle; }
 
 .idea-full {
   padding: 2rem 0 2.5rem;

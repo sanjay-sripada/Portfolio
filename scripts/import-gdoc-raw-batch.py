@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert all scripts/gdoc-raw/*.txt to assets/content/ideas/<slug>.md"""
+"""Convert all scripts/gdoc-raw/*.txt to assets/content/research/<slug>.md"""
 from __future__ import annotations
 
 import subprocess
@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "scripts/gdoc-raw"
-OUT = ROOT / "assets/content/ideas"
+OUT = ROOT / "assets/content/research"
 CONVERTER = ROOT / "scripts/gdoc-text-to-md.py"
 
 MAP = {

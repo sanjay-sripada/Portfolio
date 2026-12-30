@@ -6,8 +6,33 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sanjay-sripada.vercel.app/ideas/</loc>
+    <loc>https://sanjay-sripada.vercel.app/research/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanjay-sripada.vercel.app/research/thought-driven-computing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sanjay-sripada.vercel.app/research/personal-intelligence-platform.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjay-sripada.vercel.app/research/world-models.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjay-sripada.vercel.app/research/physical-ai-robotics.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjay-sripada.vercel.app/research/continual-learning.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

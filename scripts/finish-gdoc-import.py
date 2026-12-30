@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "scripts/gdoc-raw"
-OUT = ROOT / "assets/content/ideas"
+OUT = ROOT / "assets/content/research"
 CONVERTER = ROOT / "scripts/gdoc-text-to-md.py"
 
 # Populated from Google Docs mobilebasic (browser innerText)

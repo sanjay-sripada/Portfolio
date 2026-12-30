@@ -3,7 +3,7 @@ A New Human–AI Interaction Paradigm
 Concept Overview | Research Vision | Business Opportunity
 
 <figure class="idea-figure">
-  <img src="../assets/img/ideas/thought-driven-computing/eeg-recording.jpg" alt="Subject ready for EEG recording at the phonetics lab, Stockholm University" width="960" height="717" loading="lazy" decoding="async">
+  <img src="../assets/img/research/thought-driven-computing/eeg-recording.jpg" alt="Subject ready for EEG recording at the phonetics lab, Stockholm University" width="960" height="717" loading="lazy" decoding="async">
   <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:EEG_recording.jpg" rel="license noopener noreferrer" target="_blank">Petter Kallioinen</a>, “EEG recording,” <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener noreferrer" target="_blank">CC BY-SA 3.0</a>. EEG participant setup at Stockholm University.</figcaption>
 </figure>
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Import Notion Markdown exports into assets/content/ideas/<slug>.md
+Import Notion Markdown exports into assets/content/research/<slug>.md
 
 In Notion: page ⋯ → Export → Markdown & CSV → export each idea page (or one parent page).
 
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / "assets/content/ideas"
+DEST = ROOT / "assets/content/research"
 
 # Notion export filename (stem, lower) → site slug
 ALIASES: dict[str, str] = {
