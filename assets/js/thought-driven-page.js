@@ -7,6 +7,8 @@
     { href: "#problem", label: "Problem" },
     { href: "#bci-scope", label: "BCI" },
     { href: "#communication", label: "Communication" },
+    { href: "#cognitive-intelligence", label: "Cognitive" },
+    { href: "#application-domains", label: "Domains" },
     { href: "#architecture", label: "Architecture" },
     { href: "#scenario", label: "Example" },
     { href: "#use-cases", label: "Use cases" },

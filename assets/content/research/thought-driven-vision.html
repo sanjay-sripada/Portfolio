@@ -6,6 +6,11 @@
     <p class="tdc-lead">What if interacting with computers did not always require typing, touching, or speaking?</p>
     <p>Thought-Driven Computing explores how brain-computer interfaces and artificial intelligence could work together to translate <strong>deliberate</strong> human intentions into meaningful interactions with computers, applications, and connected devices.</p>
     <p>The goal is not unrestricted thought reading. It is to develop reliable systems that recognize intentional neural activity, understand context, and help people interact with technology more naturally.</p>
+    <p>The same stack can be extended beyond human–computer interaction: toward understanding and supporting <strong>changing cognitive states</strong> — memory, attention, learning load, and how those patterns shift over time for a given person.</p>
+    <div class="tdc-callout">
+      <strong>Cognitive extension (research question)</strong>
+      Can we build intelligent systems that understand changing cognitive states and adapt their interactions to support human memory, learning, and cognitive abilities — without claiming to read private thoughts or replace clinical care?
+    </div>
     <p>The first research wedge is <strong>accessibility and communication</strong>: helping people who cannot reliably type, speak, or point still compose messages, navigate, and request help through deliberate neural selections.</p>
     <h3>Concept pillars</h3>
     <div class="tdc-pill-row" aria-label="Concept pillars">
@@ -13,6 +18,7 @@
       <span class="tdc-pill">Intent recognition</span>
       <span class="tdc-pill">Contextual AI</span>
       <span class="tdc-pill">Assistive communication</span>
+      <span class="tdc-pill">Cognitive adaptation</span>
     </div>
     <figure class="tdc-figure">
       <img src="../assets/img/research/thought-driven-computing/cover.jpg" alt="Conceptual illustration: a person wearing an EEG headset, neural signals flowing toward a landscape path — thought-driven interaction" width="1280" height="720" loading="eager" decoding="async">
@@ -134,6 +140,87 @@
     </div>
   </section>
 
+  <section class="tdc-section" id="cognitive-intelligence">
+    <p class="tdc-eyebrow">Research direction</p>
+    <h2>Neurotechnology &amp; cognitive intelligence</h2>
+    <p>Thought-Driven Computing is not only about issuing commands. A longer-term research direction asks whether the same neural perception and AI layers could estimate <strong>contextual cognitive state</strong> — with explicit consent — and adapt interactions to support memory, learning, and rehabilitation research.</p>
+    <p>This is an extension of the existing architecture, not a separate product claim. Deliberate intent, confidence thresholds, confirmation, governance, and separation between neural decoding and LLM reasoning still apply.</p>
+
+    <h3>Combining capabilities</h3>
+    <ul>
+      <li><strong>Brain–computer interfaces (BCI)</strong> — non-invasive sensing first; invasive modalities only in formal clinical research contexts where evidence and ethics require it.</li>
+      <li><strong>EEG and neural signal processing</strong> — artifact-aware pipelines, feature extraction, and quality monitoring shared with the HCI stack.</li>
+      <li><strong>Cognitive-state estimation</strong> — probabilistic estimates of attention, task load, or performance markers from behavior + neural correlates; always uncertain and user-governed.</li>
+      <li><strong>AI-based personalized cognitive modelling</strong> — individual baselines and drift over sessions; models inform adaptation, not diagnosis, unless validated in regulated studies.</li>
+      <li><strong>Adaptive feedback systems</strong> — pacing, difficulty, and UI complexity adjusted when estimates and user preferences support it.</li>
+      <li><strong>Closed-loop neurofeedback</strong> — experimental protocols that couple measurable brain activity to guided training; efficacy depends on study design, not marketing claims.</li>
+    </ul>
+
+    <div class="tdc-compare">
+      <div class="tdc-compare-col">
+        <h3>Established &amp; emerging research</h3>
+        <p><span class="tdc-tag tdc-tag-demo">Demonstrated in research</span> EEG and other BCIs for communication, motor imagery control, and some ERP-based spellers in lab settings.</p>
+        <p><span class="tdc-tag tdc-tag-emerge">Emerging / mixed evidence</span> Real-time neurofeedback for attention and working-memory training — results vary by protocol, population, and outcome measure.</p>
+        <p><span class="tdc-tag tdc-tag-emerge">Emerging research</span> Digital cognitive assessments and passive sensing (behavioral + wearable + EEG features) as <em>research</em> biomarkers — not standalone medical devices on this site.</p>
+      </div>
+      <div class="tdc-compare-col">
+        <h3>Proposed extension (this vision)</h3>
+        <p><span class="tdc-tag tdc-tag-proposed">Proposed direction</span> Longitudinal cognitive baselines per user, with transparent uncertainty and opt-in retention limits.</p>
+        <p><span class="tdc-tag tdc-tag-proposed">Proposed direction</span> Adaptive cognitive exercises and interaction policies driven by authorized feedback — not by covert inference.</p>
+        <p><span class="tdc-tag tdc-tag-vision">Long-term hypothesis</span> Closed-loop systems may help <em>investigate</em> whether personalized neurofeedback and cognitive training support selected functions in controlled studies.</p>
+        <p class="tdc-note">BCI, EEG, and AI cannot currently cure Alzheimer’s disease, regenerate neurons, or reverse neurodegeneration. Any health-related use belongs in clinical research with appropriate oversight.</p>
+      </div>
+    </div>
+
+    <h3>Alzheimer’s disease — proposed research application</h3>
+    <p>Alzheimer’s disease and related dementias are named here as a <strong>potential</strong> application domain for this architecture — a way to make the cognitive-extension vision concrete — not as a validated medical technology offered from this portfolio.</p>
+    <p>In approved research settings, the same pipeline could help explore questions such as:</p>
+    <ol class="tdc-steps">
+      <li><strong>Cognitive monitoring</strong> — tracking changes in memory, attention, and task performance alongside authorized neural and behavioral signals over time (complementary to clinical assessment, not a replacement).</li>
+      <li><strong>Individual neural baselines</strong> — learning how one person’s patterns shift relative to their own history, to reduce false alarms from one-size-fits-all thresholds.</li>
+      <li><strong>Adaptive cognitive interaction</strong> — adjusting computer-based exercises, pacing, and prompts when estimates and clinician-defined protocols support individual needs.</li>
+      <li><strong>Neurofeedback</strong> — studying whether feedback tied to measurable brain activity can support selected cognitive functions in experimental protocols (evidence is protocol-dependent).</li>
+      <li><strong>Neurorehabilitation research</strong> — exploring personalized, multimodal interventions that combine cognitive training, feedback, and human oversight — without claiming disease modification from software alone.</li>
+    </ol>
+
+    <figure class="tdc-figure tdc-figure-arch">
+      <img src="../assets/img/research/thought-driven-computing/cognitive-pipeline.svg" alt="Cognitive pipeline: neural signals, neural perception, intent and cognitive understanding, adaptive intelligence, interaction and intervention, continuous feedback and learning" width="520" height="760" loading="lazy" decoding="async">
+      <figcaption>Cognitive extension of the stack: perception plus contextual understanding, adaptive policies, interventions, and governed closed-loop learning. Research diagram, not a diagnostic or therapeutic device.</figcaption>
+    </figure>
+
+    <div class="tdc-callout">
+      <strong>Research positioning</strong>
+      Alzheimer’s-related ideas on this page are <em>proposed research directions</em>. They are distinct from FDA-cleared diagnostic tools, disease-modifying drugs, or clinical practice guidelines. No results, trials, or publications are claimed for this portfolio project.
+    </div>
+  </section>
+
+  <section class="tdc-section" id="application-domains">
+    <p class="tdc-eyebrow">Unified vision</p>
+    <h2>Three application domains</h2>
+    <p>Human–computer interaction, personal intelligence, and neurotechnology for cognitive health are <strong>applications of the same underlying vision</strong>: neural signals and AI converging for more natural, adaptive interaction — not three unrelated projects.</p>
+    <figure class="tdc-figure tdc-figure-arch">
+      <img src="../assets/img/research/thought-driven-computing/application-domains.svg" alt="Thought-Driven Computing shared vision branching to human-computer interaction, personal intelligence, and neurotechnology for cognitive health" width="640" height="420" loading="lazy" decoding="async">
+      <figcaption>One stack, three surfaces: intent-driven HCI, personalized AI interaction, and cognitive-health research extensions.</figcaption>
+    </figure>
+    <div class="tdc-cards tdc-cards-3">
+      <article class="tdc-card">
+        <h3>Human–computer interaction</h3>
+        <p>Computers that respond to <strong>deliberate</strong> human intent — neural interfaces for controlling digital environments, assistive communication, and safe execution through the permission layer. Developed in the <a href="#evolution">HCI evolution</a> and <a href="#communication">communication</a> sections.</p>
+        <span class="tdc-potential">Application domain</span>
+      </article>
+      <article class="tdc-card">
+        <h3>Personal intelligence</h3>
+        <p>Systems that adapt to individual thinking and learning — context-aware memory, personalized tutoring, and cross-model orchestration. Complementary research: <a href="notera-personal-intelligence.html">Personal Intelligence for Learning (Notera)</a> and the <a href="personal-intelligence-platform.html">cross-model personal AI layer</a>.</p>
+        <span class="tdc-potential">Application domain</span>
+      </article>
+      <article class="tdc-card">
+        <h3>Neurotechnology &amp; cognitive health</h3>
+        <p>Understanding neural and cognitive patterns over time; cognitive monitoring and adaptive neurorehabilitation <strong>research</strong>; proposed directions involving Alzheimer’s and other neurodegenerative conditions. Expanded in <a href="#cognitive-intelligence">neurotechnology &amp; cognitive intelligence</a>.</p>
+        <span class="tdc-potential">Application domain</span>
+      </article>
+    </div>
+  </section>
+
   <section class="tdc-section" id="architecture">
     <p class="tdc-eyebrow">Section 4</p>
     <h2>System architecture</h2>
@@ -174,6 +261,17 @@
         </details>
       </div>
     </div>
+    <h3>Cognitive understanding &amp; intervention pipeline</h3>
+    <p>Alongside command decoding, the vision includes a conceptual pipeline for <strong>contextual cognitive understanding</strong> and adaptive intervention research. It does not replace the seven technical layers; it reframes how layers 2–5 can serve both intent commands and governed cognitive estimates.</p>
+    <ul>
+      <li><strong>Neural signals</strong> — authorized EEG/BCI streams with quality checks (maps to acquisition).</li>
+      <li><strong>Neural perception</strong> — filtering, artifacts, and features (maps to signal processing).</li>
+      <li><strong>Intent &amp; cognitive understanding</strong> — predefined commands plus probabilistic cognitive-state estimates, always separated from LLM invention (maps to intent recognition + constrained AI interpretation).</li>
+      <li><strong>Adaptive intelligence</strong> — personalization, baselines, and policy selection (maps to personalization + AI layer).</li>
+      <li><strong>Interaction &amp; intervention</strong> — UI, exercises, neurofeedback cues, or AAC — gated by safety (maps to safety + execution).</li>
+      <li><strong>Continuous feedback &amp; learning</strong> — outcomes, drift monitoring, and recalibration (maps to feedback + personalization).</li>
+    </ul>
+    <p>The system should not be understood as decoding isolated commands only; in cognitive-research modes it would learn contextual information about <em>authorized</em> cognitive states and adapt responses within explicit bounds. Diagram: <a href="#cognitive-intelligence">cognitive pipeline</a> in the neurotechnology section.</p>
     <h3>Communication output path</h3>
     <p>The seven layers above stay in place. For assistive communication, execution can target an AAC surface instead of a desktop action: compose text, preview it, then speak or send only after confirmation. Language-model suggestions remain optional and user-gated. The dedicated flow is shown in the <a href="#communication">communication section</a>.</p>
     <div class="tdc-arch-details">
@@ -185,6 +283,20 @@
             <li>Keep an idle / reject class so rest or noise does not type a character</li>
             <li>Show the evolving message and require an explicit confirm before speech or send</li>
             <li>Log corrections so later calibration can reduce false selections</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+    <div class="tdc-arch-details">
+      <details>
+        <summary>Cognitive extension · monitoring &amp; adaptation</summary>
+        <div class="tdc-arch-body">
+          <ul>
+            <li>Separate command classifiers from cognitive-state estimators; never route raw LLM output to clinical conclusions</li>
+            <li>Store longitudinal baselines with user-defined retention; surface uncertainty in the UI</li>
+            <li>Adapt exercise difficulty and interaction pace only when estimates and user or protocol rules agree</li>
+            <li>Neurofeedback loops require explicit session mode, start/stop, and audit logs in research builds</li>
+            <li>Health-related studies need institutional review and qualified clinical partners — not implied by this portfolio page</li>
           </ul>
         </div>
       </details>
@@ -235,6 +347,7 @@
       <article class="tdc-card"><h3>Personal computing</h3><p>Reduced friction for hands-free workflows; contextual AI that responds to intentional commands rather than constant prompting.</p><span class="tdc-potential">Potential application</span></article>
       <article class="tdc-card"><h3>AI agents</h3><p>Initiating or approving agent tasks via deliberate commands; human-in-the-loop for consequential steps.</p><span class="tdc-potential">Potential application</span></article>
       <article class="tdc-card"><h3>Robotics &amp; devices</h3><p>Intent-driven control in assistive robotics, smart environments, and human–robot interaction research.</p><span class="tdc-potential">Potential application</span></article>
+      <article class="tdc-card"><h3>Cognitive health research</h3><p>Longitudinal monitoring, adaptive cognitive exercises, and closed-loop neurofeedback <strong>studies</strong> — including proposed directions for Alzheimer’s and related conditions. Not claimed as treatment. See <a href="#cognitive-intelligence">neurotechnology &amp; cognitive intelligence</a> and <a href="#application-domains">application domains</a>.</p><span class="tdc-potential">Potential application</span></article>
     </div>
   </section>
 
@@ -256,6 +369,9 @@
       <div class="tdc-challenge"><h4>Privacy &amp; security</h4><p><em>Why hard:</em> neural data is sensitive; breaches are high impact. <em>Why it matters:</em> consent and regulation. <em>Approaches:</em> minimization, encryption, local processing, retention limits.</p></div>
       <div class="tdc-challenge"><h4>Communication rate &amp; error recovery</h4><p><em>Why hard:</em> selection BCIs are slower than speech or typing, and a single false character can change meaning. <em>Why it matters:</em> conversation fails if correction is slower than composition. <em>Approaches:</em> undo-first UI, phrase boards, confirm-before-speak, measure characters per minute with corrections included.</p></div>
       <div class="tdc-challenge"><h4>AAC integration</h4><p><em>Why hard:</em> users may already rely on eye-gaze, switches, or caregiver support. <em>Why it matters:</em> a neural add-on that ignores those workflows will not be used. <em>Approaches:</em> treat BCI as one input modality beside existing AAC, with shared confirm/cancel semantics.</p></div>
+      <div class="tdc-challenge"><h4>Cognitive-state validity</h4><p><em>Why hard:</em> EEG correlates of attention and memory are noisy and task-dependent. <em>Why it matters:</em> bad estimates could mis-pacing training or alarm users. <em>Approaches:</em> multimodal fusion, calibrated uncertainty, human override, and study-specific endpoints.</p></div>
+      <div class="tdc-challenge"><h4>Longitudinal drift</h4><p><em>Why hard:</em> aging, medication, sleep, and neurodegeneration change signals over months. <em>Why it matters:</em> baselines must distinguish person-specific drift from pipeline failure. <em>Approaches:</em> within-subject modeling, periodic re-baseline, clinical covariates where studies allow.</p></div>
+      <div class="tdc-challenge"><h4>Clinical &amp; regulatory boundary</h4><p><em>Why hard:</em> health claims trigger medical-device rules and equipoise requirements. <em>Why it matters:</em> overstating BCI/AI capabilities harms patients and research integrity. <em>Approaches:</em> label research prototypes clearly, partner with qualified investigators, separate wellness demos from diagnostic claims.</p></div>
     </div>
   </section>
 
@@ -264,11 +380,12 @@
     <h2>Research &amp; development roadmap</h2>
     <p>Proposed phases for my own learning and experimentation. Statuses reflect this portfolio — not a company roadmap.</p>
     <div class="tdc-roadmap">
-      <article class="tdc-roadmap-phase" id="phase-1"><div class="tdc-phase-head"><h3>Phase 1 — Research foundation</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Study BCI fundamentals; literature review; public EEG datasets; motor imagery &amp; ERP basics; MNE-Python and MOABB exploration.</p><p><strong>Communication addition:</strong> Review P300/SSVEP spellers, AAC workflows, and speech-neuroprosthesis literature as a separate evidence track.</p><p><strong>Deliverable:</strong> Research notes and dataset familiarity.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-2"><div class="tdc-phase-head"><h3>Phase 2 — First offline prototype</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Left- vs-right motor imagery on a public dataset; preprocessing; baseline classifier; held-out evaluation; false activations and cross-session checks.</p><p><strong>Communication addition:</strong> If a public ERP/speller dataset is suitable, run an offline selection experiment with an explicit reject/idle class.</p><p><strong>Deliverable:</strong> Offline EEG classification experiment.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-3"><div class="tdc-phase-head"><h3>Phase 3 — Real-time interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Compatible EEG hardware; streaming pipeline; predefined command recognition; simple computer interaction demo.</p><p><strong>Communication addition:</strong> Drive a minimal AAC board — select, confirm, undo, speak — from recognized commands only.</p><p><strong>Deliverable:</strong> Real-time neural interaction prototype.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-4"><div class="tdc-phase-head"><h3>Phase 4 — AI intelligence layer</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Connect recognized commands to an interpreter; context; personalization; permission and confirmation; reliability evaluation.</p><p><strong>Communication addition:</strong> Offer optional, user-gated phrase suggestions; never auto-send or auto-speak a completed message.</p><p><strong>Deliverable:</strong> Experimental neural-to-AI integration.</p></article>
-      <article class="tdc-roadmap-phase" id="phase-5"><div class="tdc-phase-head"><h3>Phase 5 — Expanded interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Additional command categories; adaptive models; application integrations; agent and robotics explorations as research permits.</p><p><strong>Communication addition:</strong> Explore caregiver review, phrase libraries, and coexistence with eye-gaze or switch input as research permits.</p><p><strong>Deliverable:</strong> Expanded research platform.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-1"><div class="tdc-phase-head"><h3>Phase 1 — Research foundation</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Study BCI fundamentals; literature review; public EEG datasets; motor imagery &amp; ERP basics; MNE-Python and MOABB exploration.</p><p><strong>Communication addition:</strong> Review P300/SSVEP spellers, AAC workflows, and speech-neuroprosthesis literature as a separate evidence track.</p><p><strong>Cognitive addition:</strong> Survey neurofeedback and cognitive-training evidence; note regulatory boundaries for health-related claims.</p><p><strong>Deliverable:</strong> Research notes and dataset familiarity.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-2"><div class="tdc-phase-head"><h3>Phase 2 — First offline prototype</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Left- vs-right motor imagery on a public dataset; preprocessing; baseline classifier; held-out evaluation; false activations and cross-session checks.</p><p><strong>Communication addition:</strong> If a public ERP/speller dataset is suitable, run an offline selection experiment with an explicit reject/idle class.</p><p><strong>Cognitive addition:</strong> Optional offline workload or attention proxy tasks — report uncertainty, not clinical labels.</p><p><strong>Deliverable:</strong> Offline EEG classification experiment.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-3"><div class="tdc-phase-head"><h3>Phase 3 — Real-time interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Compatible EEG hardware; streaming pipeline; predefined command recognition; simple computer interaction demo.</p><p><strong>Communication addition:</strong> Drive a minimal AAC board — select, confirm, undo, speak — from recognized commands only.</p><p><strong>Cognitive addition:</strong> Session modes that separate command control from any experimental neurofeedback UI.</p><p><strong>Deliverable:</strong> Real-time neural interaction prototype.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-4"><div class="tdc-phase-head"><h3>Phase 4 — AI intelligence layer</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Connect recognized commands to an interpreter; context; personalization; permission and confirmation; reliability evaluation.</p><p><strong>Communication addition:</strong> Offer optional, user-gated phrase suggestions; never auto-send or auto-speak a completed message.</p><p><strong>Cognitive addition:</strong> Personal baselines for non-clinical tasks; adaptive pacing policies with explicit user override.</p><p><strong>Deliverable:</strong> Experimental neural-to-AI integration.</p></article>
+      <article class="tdc-roadmap-phase" id="phase-5"><div class="tdc-phase-head"><h3>Phase 5 — Expanded interaction</h3><span class="tdc-status tdc-status-planned">Planned</span></div><p>Additional command categories; adaptive models; application integrations; agent and robotics explorations as research permits.</p>
+      <p><strong>Communication addition:</strong> Explore caregiver review, phrase libraries, and coexistence with eye-gaze or switch input as research permits.</p><p><strong>Cognitive addition:</strong> If ethics and partnerships allow, prototype governed cognitive baselines and adaptive exercise pacing on non-clinical tasks before any health study.</p><p><strong>Deliverable:</strong> Expanded research platform.</p></article>
     </div>
   </section>
 
@@ -282,6 +399,7 @@
       <li>Robustness: cross-session and cross-user generalization (where applicable).</li>
       <li>Usability: inference latency, calibration time, task completion, subjective comfort/trust.</li>
       <li>Communication: selection accuracy, characters per minute, information transfer rate, undo/correction rate, time-to-message, and confirm-before-speak success.</li>
+      <li>Cognitive research (where applicable): estimator calibration, within-subject drift, task performance vs. baseline, user-reported load, neurofeedback protocol adherence, and adverse events (fatigue, frustration, false alarms).</li>
     </ul>
     <div class="tdc-callout">
       <strong>Why accuracy alone is insufficient</strong>
@@ -315,6 +433,10 @@
     <p>Planning and tool use — useful at the execution layer once intent is <em>explicitly</em> authorized through the safety gate.</p>
     <h3>Assistive and augmentative communication</h3>
     <p>AAC covers the tools people already use to communicate without reliable speech or typing: symbol boards, eye-gaze, switches, and speech-generating devices. Thought-Driven Computing should plug into that field as an additional input path, not replace clinical AAC practice.</p>
+    <h3>Cognitive neuroscience &amp; neurorehabilitation</h3>
+    <p>Fields studying attention, memory, neurofeedback, and computer-based cognitive training. Overlap with this vision is at the level of <em>research infrastructure</em> — not a claim that consumer BCIs already diagnose or treat neurodegenerative disease.</p>
+    <h3>Personal intelligence systems</h3>
+    <p>Adaptive AI that learns individual context over time — see <a href="personal-intelligence-platform.html">cross-model personal AI</a> and <a href="notera-personal-intelligence.html">Notera learning research</a>. Thought-Driven Computing could eventually share personalization and memory patterns where users explicitly link them.</p>
   </section>
 
   <section class="tdc-section" id="references">
@@ -331,6 +453,12 @@
       <li>Farwell &amp; Donchin (1988). <em>Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/2461285/" rel="noopener noreferrer" target="_blank">PubMed</a> — foundational P300 speller for locked-in communication.</li>
       <li>Moses et al. (2021). <em>Neuroprosthesis for decoding speech in a paralyzed person with anarthria.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/34260835/" rel="noopener noreferrer" target="_blank">PubMed</a> · <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2027540" rel="noopener noreferrer" target="_blank">NEJM</a></li>
       <li>Willett et al. (2023). <em>A high-performance speech neuroprosthesis.</em> <a href="https://www.nature.com/articles/s41586-023-06377-x" rel="noopener noreferrer" target="_blank">Nature</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37612500/" rel="noopener noreferrer" target="_blank">PubMed</a></li>
+      <li>Trambaiolli et al. (2021). <em>Neurofeedback and the aging brain: a systematic review of training protocols for dementia and mild cognitive impairment.</em> <a href="https://pubmed.ncbi.nlm.nih.gov/34177558/" rel="noopener noreferrer" target="_blank">PubMed</a> — evidence remains mixed; not validation of any system on this site.</li>
+    </ul>
+    <h3>Context (not endorsements)</h3>
+    <ul class="tdc-ref-list">
+      <li><a href="https://www.alz.org/alzheimers-dementia/research_progress" rel="noopener noreferrer" target="_blank">Alzheimer’s Association — research landscape</a> (disease biology and clinical trials; distinct from BCI software claims).</li>
+      <li><a href="https://www.nia.nih.gov/health/alzheimers-and-dementia" rel="noopener noreferrer" target="_blank">NIH National Institute on Aging — Alzheimer’s &amp; dementia information</a></li>
     </ul>
     <h3>Organizations (landscape)</h3>
     <ul class="tdc-ref-list">
@@ -354,6 +482,7 @@
     <h2>A human-centered future of computing</h2>
     <p>Interfaces should augment human agency — not demand constant translation of intent into commands, and never treat neural activity as implicit consent. The goal is computing that meets people where they are: including researchers, clinicians, and users who need alternatives to conventional input.</p>
     <p>For communication, that future is practical before it is cinematic: a person composes their own words, reviews them, and chooses when they are spoken or sent. Richer decoding can come later, and only with the same consent and correction guarantees.</p>
+    <p>For cognitive science and neurotechnology, the bar is even higher: adaptive systems may help researchers study memory, attention, and rehabilitation protocols — but they must not pretend to cure neurodegeneration or replace clinicians. Thought-Driven Computing is an exploration of how human thought, neural signals, and artificial intelligence can converge for more natural, adaptive interaction — with applications that may extend into cognitive health research when evidence and ethics allow.</p>
   </section>
 
   <section class="tdc-section" id="motivation">

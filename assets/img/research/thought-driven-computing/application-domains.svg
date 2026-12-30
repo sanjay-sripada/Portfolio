@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="tdc-dom-title tdc-dom-desc">
+  <title id="tdc-dom-title">Three application domains of Thought-Driven Computing</title>
+  <desc id="tdc-dom-desc">One shared vision branching to human-computer interaction, personal intelligence, and neurotechnology for cognitive health research.</desc>
+  <defs>
+    <linearGradient id="dbox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7f1"/>
+      <stop offset="100%" stop-color="#f0e8db"/>
+    </linearGradient>
+    <marker id="darrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#143028"/>
+    </marker>
+  </defs>
+  <style>
+    .hub { fill: #143028; stroke: #143028; }
+    .b { fill: url(#dbox); stroke: #143028; stroke-width: 1.5; }
+    .t { font: 600 12px Sora, system-ui, sans-serif; fill: #143028; }
+    .s { font: 400 10px Sora, system-ui, sans-serif; fill: #5c5348; }
+    .ht { font: 600 14px Sora, system-ui, sans-serif; fill: #f4ecdf; }
+    .hs { font: 400 10px Sora, system-ui, sans-serif; fill: #d4e4dc; }
+    .l { stroke: #143028; stroke-width: 1.5; fill: none; marker-end: url(#darrow); }
+    .n { stroke: #3d6b5c; stroke-width: 1; fill: none; opacity: 0.4; }
+  </style>
+  <circle class="n" cx="120" cy="300" r="28" fill="none"/>
+  <circle class="n" cx="520" cy="300" r="28" fill="none"/>
+  <path class="n" d="M 300 95 C 280 130 260 170 240 210 M 340 95 C 360 130 380 170 400 210"/>
+  <rect class="hub" x="220" y="36" width="200" height="72" rx="10"/>
+  <text class="ht" x="320" y="64" text-anchor="middle">Thought-Driven</text>
+  <text class="ht" x="320" y="82" text-anchor="middle">Computing</text>
+  <text class="hs" x="320" y="98" text-anchor="middle">Shared neural + AI stack</text>
+  <line class="l" x1="280" y1="108" x2="160" y2="178"/>
+  <line class="l" x1="320" y1="108" x2="320" y2="178"/>
+  <line class="l" x1="360" y1="108" x2="480" y2="178"/>
+  <rect class="b" x="40" y="178" width="180" height="100" rx="8"/>
+  <text class="t" x="130" y="204" text-anchor="middle">Human–computer</text>
+  <text class="t" x="130" y="222" text-anchor="middle">interaction</text>
+  <text class="s" x="130" y="244" text-anchor="middle">Intent · control · interfaces</text>
+  <text class="s" x="130" y="260" text-anchor="middle">Accessibility &amp; communication</text>
+  <rect class="b" x="230" y="178" width="180" height="100" rx="8"/>
+  <text class="t" x="320" y="204" text-anchor="middle">Personal intelligence</text>
+  <text class="s" x="320" y="228" text-anchor="middle">Adaptive learning &amp; context</text>
+  <text class="s" x="320" y="244" text-anchor="middle">Individual models · memory</text>
+  <text class="s" x="320" y="260" text-anchor="middle">Personalized AI interaction</text>
+  <rect class="b" x="420" y="178" width="180" height="100" rx="8"/>
+  <text class="t" x="510" y="204" text-anchor="middle">Neurotechnology &amp;</text>
+  <text class="t" x="510" y="222" text-anchor="middle">cognitive health</text>
+  <text class="s" x="510" y="244" text-anchor="middle">Monitoring · baselines</text>
+  <text class="s" x="510" y="260" text-anchor="middle">Research · neurorehabilitation</text>
+  <text class="s" x="320" y="388" text-anchor="middle" font-style="italic">One vision — three application surfaces, not three separate products</text>
+</svg>

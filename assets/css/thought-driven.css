@@ -381,6 +381,18 @@ body.research-blog .idea-pager {
   }
 }
 
+@media (min-width: 720px) {
+  .tdc-cards.tdc-cards-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 719px) {
+  .tdc-cards.tdc-cards-3 .tdc-card + .tdc-card {
+    margin-top: 0;
+  }
+}
+
 .tdc-card {
   padding: 1rem;
   border: 1px solid var(--tdc-rule);

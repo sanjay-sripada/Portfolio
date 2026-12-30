@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 760" width="520" height="760" role="img" aria-labelledby="tdc-cog-title tdc-cog-desc">
+  <title id="tdc-cog-title">Cognitive understanding and intervention pipeline</title>
+  <desc id="tdc-cog-desc">Flow from neural signals through perception and intent or cognitive understanding, adaptive intelligence, interaction and intervention, to continuous feedback and learning. Research diagram, not a clinical system.</desc>
+  <defs>
+    <linearGradient id="cgbox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7f1"/>
+      <stop offset="100%" stop-color="#f0e8db"/>
+    </linearGradient>
+    <marker id="cgarrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#143028"/>
+    </marker>
+  </defs>
+  <style>
+    .b { fill: url(#cgbox); stroke: #143028; stroke-width: 1.5; }
+    .t { font: 600 13px Sora, system-ui, sans-serif; fill: #143028; }
+    .s { font: 400 11px Sora, system-ui, sans-serif; fill: #5c5348; }
+    .l { stroke: #143028; stroke-width: 1.5; fill: none; marker-end: url(#cgarrow); }
+    .fb { stroke: #a67c42; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; marker-end: url(#cgarrow); }
+    .sig { stroke: #3d6b5c; stroke-width: 1; fill: none; opacity: 0.55; }
+  </style>
+  <!-- subtle EEG motif -->
+  <path class="sig" d="M 24 120 Q 40 100 56 120 T 88 120 T 120 108 T 152 128 T 184 118 T 216 124" />
+  <path class="sig" d="M 304 120 Q 320 108 336 122 T 368 114 T 400 126 T 432 112 T 464 120 T 496 116" />
+  <g>
+    <rect class="b" x="60" y="28" width="400" height="56" rx="8"/>
+    <text class="t" x="260" y="52" text-anchor="middle">Neural signals</text>
+    <text class="s" x="260" y="70" text-anchor="middle">EEG · BCI channels · authorized recording</text>
+    <line class="l" x1="260" y1="84" x2="260" y2="102"/>
+
+    <rect class="b" x="60" y="102" width="400" height="64" rx="8"/>
+    <text class="t" x="260" y="126" text-anchor="middle">Neural perception</text>
+    <text class="s" x="260" y="144" text-anchor="middle">Filtering · artifacts · features · quality gates</text>
+    <line class="l" x1="260" y1="166" x2="260" y2="184"/>
+
+    <rect class="b" x="60" y="184" width="400" height="72" rx="8"/>
+    <text class="t" x="260" y="208" text-anchor="middle">Intent &amp; cognitive understanding</text>
+    <text class="s" x="260" y="226" text-anchor="middle">Commands · attention · workload · session context</text>
+    <text class="s" x="260" y="242" text-anchor="middle">Not unrestricted thought reading</text>
+    <line class="l" x1="260" y1="256" x2="260" y2="274"/>
+
+    <rect class="b" x="60" y="274" width="400" height="64" rx="8"/>
+    <text class="t" x="260" y="298" text-anchor="middle">Adaptive intelligence</text>
+    <text class="s" x="260" y="316" text-anchor="middle">Personal models · cognitive baselines · AI policy</text>
+    <line class="l" x1="260" y1="338" x2="260" y2="356"/>
+
+    <rect class="b" x="60" y="356" width="400" height="72" rx="8"/>
+    <text class="t" x="260" y="380" text-anchor="middle">Interaction &amp; intervention</text>
+    <text class="s" x="260" y="398" text-anchor="middle">UI · cognitive exercises · neurofeedback cues</text>
+    <text class="s" x="260" y="414" text-anchor="middle">Clinical study protocols only where appropriate</text>
+    <line class="l" x1="260" y1="428" x2="260" y2="446"/>
+
+    <rect class="b" x="60" y="446" width="400" height="64" rx="8"/>
+    <text class="t" x="260" y="470" text-anchor="middle">Continuous feedback &amp; learning</text>
+    <text class="s" x="260" y="488" text-anchor="middle">Outcomes · drift · recalibration · governed retention</text>
+
+    <path class="fb" d="M 460 478 C 492 478, 504 310, 460 292"/>
+    <text class="s" x="488" y="390" transform="rotate(90 488 390)">Closed-loop learning</text>
+  </g>
+</svg>
