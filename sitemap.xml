@@ -11,6 +11,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sanjay-sripada.vercel.app/research/notera-personal-intelligence.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://sanjay-sripada.vercel.app/research/thought-driven-computing.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

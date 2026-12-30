@@ -1,12 +1,24 @@
 {
   "topics": [
     {
+      "slug": "notera-personal-intelligence",
+      "cover": "assets/img/research/notera-personal-intelligence/cover.jpg",
+      "title": "Personal Intelligence for Learning",
+      "category": "Learning AI · Notera",
+      "status": "building",
+      "pitch": "Notera AI explores a Personal Intelligence Engine for Learning — multimodal lesson understanding, a personal knowledge graph, evidence-grounded teaching, and an honest split between shipped foundations and future research.",
+      "problem": "Learning stays fragmented across videos, PDFs, and chat tools. Summaries do not build understanding; generic assistants forget prior lessons; few systems separate source evidence, reviewed knowledge, and inferred mastery.",
+      "audience": "Engineers building educational AI, learners who want interactive teaching grounded in what they actually studied, and collaborators evaluating multimodal understanding and tutor quality.",
+      "solution": "A pipeline from perception (speech, vision, alignment) through lesson understanding into a Personal Knowledge Graph, learner memory, and two experiences: an Interactive AI Professor (implemented foundations) and an AI Educational Video Studio (planned). JEPA predictive learning is an active research direction, not production knowledge.",
+      "differentiation": "Evidence-grounded explanations with provenance, user-reviewed knowledge separate from model predictions, incremental lesson understanding integrated with practice signals, and transparent status labels for implemented vs. in-progress vs. planned capabilities — documented alongside the shipped Notera product."
+    },
+    {
       "slug": "personal-intelligence-platform",
       "cover": "assets/img/research/personal-intelligence-platform/cover.jpg",
-      "title": "Personal Intelligence Platform",
-      "category": "Personalization · prototype direction",
+      "title": "Cross-Model Personal AI Layer",
+      "category": "AI infrastructure · cross-model",
       "status": "validating",
-      "pitch": "An adaptive layer between you and any foundation model — personal memory and preferences on one side, measurable human capability growth on the other.",
+      "pitch": "A model-agnostic personal layer between you and any foundation model — unified memory and orchestration on one side, measurable human capability growth on the other. (Distinct from Notera’s learning-specific research.)",
       "problem": "Today's assistants optimize for useful answers and finished tasks, but personal context stays fragmented across chats and providers. People re-explain background and goals, responses stay generic, and easy answers can reduce independent thinking. Almost no product measures whether you actually retain knowledge or solve similar problems without the model.",
       "audience": "Knowledge workers, builders, and lifelong learners who use multiple AI tools daily and want continuity — not another chat window — without giving up control of what gets remembered.",
       "solution": "A model-independent platform that sits between the user and OpenAI, Anthropic, Google, and open models. User-approved interactions feed a personal profile, typed memory (semantic, episodic, procedural, project, learning), preference learning, and a knowledge graph. Orchestration classifies intent, builds context, adapts prompts transparently, and evaluates responses. A Human Development layer adds modes (Execute, Explain, Guide, Challenge, Practice, Reflect), gap detection, retrieval practice, and progress tracked with evidence — not vanity scores. MVP phases prove personalization first, then guided learning, then co-evolution.",

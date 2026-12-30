@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 1180" role="img" aria-labelledby="notera-arch-title notera-arch-desc">
+  <title id="notera-arch-title">Notera Personal Intelligence Engine architecture</title>
+  <desc id="notera-arch-desc">Flow from multimodal inputs through perception and understanding into a personal knowledge graph, learner memory, and two learning experiences: educational video studio and interactive AI professor.</desc>
+  <defs>
+    <linearGradient id="nbox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7f1"/>
+      <stop offset="100%" stop-color="#f0e8db"/>
+    </linearGradient>
+    <marker id="narrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#143028"/>
+    </marker>
+  </defs>
+  <style>
+    .b { fill: url(#nbox); stroke: #143028; stroke-width: 1.5; }
+    .t { font: 600 13px Sora, system-ui, sans-serif; fill: #143028; }
+    .s { font: 400 11px Sora, system-ui, sans-serif; fill: #5c5348; }
+    .l { stroke: #143028; stroke-width: 1.5; fill: none; marker-end: url(#narrow); }
+    .dash { stroke: #a67c42; stroke-width: 1.2; fill: none; stroke-dasharray: 5 4; }
+    .g { font: 500 10px Sora, system-ui, sans-serif; fill: #6b5d4a; }
+  </style>
+  <text class="g" x="280" y="18" text-anchor="middle">INPUT</text>
+  <rect class="b" x="50" y="26" width="460" height="72" rx="8"/>
+  <text class="t" x="280" y="52" text-anchor="middle">Multimodal study materials</text>
+  <text class="s" x="280" y="72" text-anchor="middle">Video · audio · PDF · slides · notes · screen capture</text>
+  <line class="l" x1="280" y1="98" x2="280" y2="116"/>
+  <text class="g" x="280" y="112" text-anchor="middle">PERCEPTION</text>
+  <rect class="b" x="50" y="118" width="460" height="68" rx="8"/>
+  <text class="t" x="280" y="144" text-anchor="middle">Perception stack</text>
+  <text class="s" x="280" y="164" text-anchor="middle">Speech · OCR · vision · temporal alignment · provenance</text>
+  <line class="l" x1="280" y1="186" x2="280" y2="204"/>
+  <text class="g" x="280" y="200" text-anchor="middle">UNDERSTANDING</text>
+  <rect class="b" x="50" y="206" width="460" height="68" rx="8"/>
+  <text class="t" x="280" y="232" text-anchor="middle">Lesson understanding</text>
+  <text class="s" x="280" y="252" text-anchor="middle">Concepts · claims · relationships · evidence · context</text>
+  <line class="l" x1="280" y1="274" x2="280" y2="292"/>
+  <text class="g" x="280" y="288" text-anchor="middle">KNOWLEDGE</text>
+  <rect class="b" x="50" y="294" width="460" height="68" rx="8"/>
+  <text class="t" x="280" y="320" text-anchor="middle">Personal Knowledge Graph</text>
+  <text class="s" x="280" y="340" text-anchor="middle">Structured knowledge · aliases · provenance · cross-lesson links</text>
+  <line class="l" x1="280" y1="362" x2="280" y2="380"/>
+  <text class="g" x="280" y="376" text-anchor="middle">MEMORY &amp; LEARNING</text>
+  <rect class="b" x="50" y="382" width="460" height="80" rx="8"/>
+  <text class="t" x="280" y="408" text-anchor="middle">Learner context &amp; learning signals</text>
+  <text class="s" x="280" y="428" text-anchor="middle">History · practice · gaps · review state</text>
+  <text class="s" x="280" y="448" text-anchor="middle">JEPA predictive research (not verified knowledge)</text>
+  <line class="l" x1="280" y1="462" x2="280" y2="486"/>
+  <text class="g" x="280" y="482" text-anchor="middle">LEARNING EXPERIENCES</text>
+  <line class="l" x1="280" y1="486" x2="280" y2="510"/>
+  <line class="l" x1="280" y1="510" x2="150" y2="510"/>
+  <line class="l" x1="280" y1="510" x2="410" y2="510"/>
+  <line class="l" x1="150" y1="510" x2="150" y2="528"/>
+  <line class="l" x1="410" y1="510" x2="410" y2="528"/>
+  <rect class="b" x="30" y="528" width="240" height="72" rx="8"/>
+  <text class="t" x="150" y="554" text-anchor="middle">Video studio</text>
+  <text class="s" x="150" y="574" text-anchor="middle">Storyboard · visuals · narration</text>
+  <text class="s" x="150" y="590" text-anchor="middle">(product direction)</text>
+  <rect class="b" x="290" y="528" width="240" height="72" rx="8"/>
+  <text class="t" x="410" y="554" text-anchor="middle">AI professor</text>
+  <text class="s" x="410" y="574" text-anchor="middle">Lectures · Q&amp;A · evidence</text>
+  <text class="s" x="410" y="590" text-anchor="middle">(foundation shipped)</text>
+  <line class="l" x1="150" y1="600" x2="150" y2="632"/>
+  <line class="l" x1="410" y1="600" x2="410" y2="632"/>
+  <line class="l" x1="150" y1="632" x2="410" y2="632"/>
+  <line class="l" x1="280" y1="632" x2="280" y2="652"/>
+  <text class="g" x="280" y="648" text-anchor="middle">PERSONALIZED LEARNING</text>
+  <rect class="b" x="50" y="654" width="460" height="56" rx="8"/>
+  <text class="t" x="280" y="680" text-anchor="middle">Adaptive teaching · revision · exploration</text>
+  <text class="s" x="280" y="698" text-anchor="middle">Continuous improvement from demonstrated progress</text>
+</svg>

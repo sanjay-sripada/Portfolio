@@ -1,15 +1,17 @@
-Personal Intelligence Platform
-Personal Intelligence Platform
+Cross-Model Personal AI Layer
+Cross-Model Personal AI Layer
 High-Level Design (HLD)
 
 Document version: 1.0
 **Status: Proposed Architecture**
-**Product category: Personal Intelligence Infrastructure**
+**Product category: Cross-model personal AI infrastructure**
 **Architecture approach: Modular, model-independent, feedback-driven system**
+
+<p class="research-edit-note">Not the same as <a href="notera-personal-intelligence.html">Personal Intelligence for Learning</a> (Notera): that line is about educational materials, tutoring, and lesson intelligence. This document is the broader layer that could sit above many models and tools — including, in principle, Notera.</p>
 
 ## Executive Summary
 
-We propose building a Personal Intelligence Platform that continuously improves the relationship between an individual and AI.
+We propose building a cross-model personal AI layer (historically drafted as a “Personal Intelligence Platform”) that continuously improves the relationship between an individual and AI.
 
 **The platform has two interconnected objectives**
 

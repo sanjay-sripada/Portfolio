@@ -1,0 +1,282 @@
+<div class="notera-wrap">
+  <header class="notera-research-head" id="top">
+    <h1>Notera AI</h1>
+    <p class="notera-research-subtitle">Personal Intelligence for Learning</p>
+    <p class="lead"><em>Building an AI system that understands what you learn, teaches you interactively, and remembers how you learn.</em></p>
+  </header>
+
+  <section class="notera-section" id="abstract">
+    <h2>Abstract</h2>
+    <p>Learning today happens across videos, lectures, PDFs, textbooks, presentations, and handwritten notes. These formats provide access to enormous amounts of information, but learning often remains fragmented and passive.</p>
+    <p>People consume educational content, take notes, and move between resources, yet struggle to connect concepts, develop deeper understanding, and retain what they learn.</p>
+    <p>Notera AI explores a different approach: a <strong>Personal Intelligence Engine for Learning</strong>. The goal is to build an AI system that can perceive educational information across modalities, understand concepts and relationships, organize knowledge, maintain contextual memory, and use that knowledge to teach individuals through personalized, interactive learning experiences.</p>
+    <p>The broader vision combines multimodal AI, knowledge representation, predictive learning, educational content generation, and adaptive teaching. Rather than simply summarizing information or answering questions, Notera aims to transform information into understanding and understanding into reusable knowledge.</p>
+    <p class="notera-research-link">Product snapshot (what ships today): <a href="../project/notera.html">Notera AI project page</a>. Related research (different scope): <a href="personal-intelligence-platform.html">Cross-Model Personal AI Layer</a> — model-agnostic memory and orchestration, not lesson-specific intelligence.</p>
+  </section>
+
+  <section class="notera-section" id="problem">
+    <h2>The problem</h2>
+    <p>Most learning tools optimize for access or convenience, not durable understanding. The friction shows up in predictable ways:</p>
+    <ul>
+      <li>Educational content is fragmented across video platforms, PDF readers, slide decks, and notebooks with no shared model of what the learner knows.</li>
+      <li>Video consumption is largely passive: pausing to scribble breaks flow, and rewinding rarely rebuilds conceptual structure.</li>
+      <li>PDFs and textbooks do not adapt explanations to prior knowledge, pace, or demonstrated gaps.</li>
+      <li>AI summarizers compress text into bullets without checking whether the learner can apply or connect ideas.</li>
+      <li>Generic chatbots lack persistent learning context across lessons, sessions, and modalities.</li>
+      <li>Students struggle to connect concepts introduced in different lessons or sources, even when the underlying ideas overlap.</li>
+      <li>Few systems distinguish what is source-supported, what the learner has reviewed, and what the model merely predicts about mastery.</li>
+    </ul>
+    <p>A more integrated learning intelligence system is needed: one that grounds explanations in evidence, remembers the learner’s journey, and teaches interactively instead of dumping information.</p>
+  </section>
+
+  <section class="notera-section" id="vision">
+    <h2>Vision — a personal AI professor</h2>
+    <p>The long-term experience is closer to studying with an excellent professor than chatting with a general assistant or passively watching a recording. The professor metaphor is intentional: it emphasizes explanation quality, adaptability, and accountability to the material—not impersonation of any real educator.</p>
+    <p>An effective AI learning partner should:</p>
+    <ul>
+      <li>Understand the material being studied, including structure, prerequisites, and hard steps.</li>
+      <li>Remember concepts the learner has encountered before and how they were explained.</li>
+      <li>Track demonstrated progress from practice, review, and interaction—not assume mastery from completion alone.</li>
+      <li>Explain difficult ideas in multiple ways when the first explanation does not land.</li>
+      <li>Offer examples, diagrams, and small demonstrations tied to the source material.</li>
+      <li>Allow interruptions: questions mid-lecture without losing thread or context.</li>
+      <li>Adapt depth, pace, and formality based on signals from the learner and the lesson.</li>
+      <li>Connect knowledge across videos, documents, and prior sessions in a personal knowledge graph.</li>
+    </ul>
+    <p>Clarity and technical depth in teaching—qualities often associated with educators like Andrej Karpathy—inform the bar for explanations. Notera does not reproduce anyone’s identity or voice; it aims for the same standard of structured reasoning about hard topics.</p>
+  </section>
+
+  <section class="notera-section" id="multimodal">
+    <h2>Multimodal perception and understanding</h2>
+    <p>Educational information is inherently multimodal. Notera’s intelligence engine is designed to ingest and relate:</p>
+    <ul>
+      <li>Educational videos and recorded lectures</li>
+      <li>Spoken explanations and audio tracks</li>
+      <li>PDFs, textbooks, and documents</li>
+      <li>Presentations and slides</li>
+      <li>Handwritten notes and mathematical notation</li>
+      <li>Diagrams and technical illustrations</li>
+      <li>Screen recordings and live demonstrations</li>
+    </ul>
+    <h3>Technical challenges</h3>
+    <ul>
+      <li><strong>OCR and handwriting recognition</strong> — reliably reading equations, symbols, and informal notation.</li>
+      <li><strong>Visual scene and slide understanding</strong> — linking figures to spoken claims.</li>
+      <li><strong>Audio/video temporal alignment</strong> — mapping concepts to timestamps and slide transitions.</li>
+      <li><strong>Concept and relationship extraction</strong> — moving from tokens to teachable structure.</li>
+      <li><strong>Evidence provenance</strong> — every claim traceable to a source span.</li>
+      <li><strong>Multimodal reasoning</strong> — resolving contradictions across modalities.</li>
+      <li><strong>Uncertainty handling</strong> — abstaining or asking for review when evidence is weak.</li>
+    </ul>
+    <div class="notera-callout">
+      <p><span class="cap cap-implemented">Implemented</span> foundations focus on <strong>video and audio lessons</strong>: capture, transcription, timestamped content, and lesson-understanding orchestration with evidence contracts.</p>
+      <p style="margin:0.65rem 0 0"><span class="cap cap-planned">Planned</span> work covers comprehensive PDF/textbook ingestion, handwriting-heavy math, and unified visual understanding across all formats.</p>
+    </div>
+  </section>
+
+  <section class="notera-section" id="knowledge">
+    <h2>Knowledge representation and memory</h2>
+    <p>Raw transcripts and pixels are not sufficient for teaching. Notera converts processed material into <strong>structured knowledge</strong> the tutor can query, explain, and revise over time.</p>
+    <h3>Representation goals</h3>
+    <ul>
+      <li><strong>Concepts and aliases</strong> — stable identities for ideas with synonymous phrasing.</li>
+      <li><strong>Claims and evidence</strong> — assertions linked to transcript spans, slides, or other sources.</li>
+      <li><strong>Relationships</strong> — prerequisites, contrasts, examples-of, and part-of links between concepts.</li>
+      <li><strong>Personal Knowledge Graph</strong> — a learner-specific graph that grows across lessons.</li>
+      <li><strong>Cross-lesson connections</strong> — reuse prior explanations when the same idea reappears.</li>
+      <li><strong>Provenance</strong> — source id, time range, and processing version for auditability.</li>
+      <li><strong>Reviewed vs. unreviewed knowledge</strong> — user acceptance workflows before treating items as trusted.</li>
+      <li><strong>Learning-state tracking</strong> — practice results, revision schedules, and explicit learner feedback.</li>
+      <li><strong>Long-term contextual memory</strong> — session history without collapsing everything into one undifferentiated blob.</li>
+    </ul>
+    <p>Three classes of information must remain separate: <strong>source-supported facts</strong>, <strong>user-reviewed knowledge</strong>, and <strong>model-generated predictions</strong> (including inferred mastery). Completing a lesson or receiving a fluent answer must not automatically count as proof of understanding.</p>
+  </section>
+
+  <section class="notera-section" id="jepa">
+    <h2>Predictive learning and JEPA</h2>
+    <p>Beyond retrieval over transcripts, Notera investigates <strong>predictive representations</strong> inspired by Joint Embedding Predictive Architecture (JEPA). The hypothesis: models that predict latent structure of educational content may capture how ideas evolve through a lecture—temporal buildup, recurring motifs, and implicit dependencies—more robustly than shallow text matching alone.</p>
+    <h3>Research directions</h3>
+    <ul>
+      <li>Context encoders over aligned multimodal segments (audio, visual frames, structured notes).</li>
+      <li>Target encoders for future segments or held-out views of the same lesson.</li>
+      <li>Latent spaces where prediction errors highlight surprising or pedagogically important transitions.</li>
+      <li>Predictive objectives that respect time and modality dropout.</li>
+      <li>Evaluation methodology comparing predictive embeddings to downstream tutoring and gap-detection tasks.</li>
+    </ul>
+    <div class="notera-callout">
+      <p><span class="cap cap-progress">In progress</span> JEPA is an <strong>ongoing research direction</strong>. There is no production-deployed JEPA model in Notera today, and predictive embeddings must not be confused with verified knowledge in the graph.</p>
+    </div>
+  </section>
+
+  <section class="notera-section" id="experiences">
+    <h2>Two complementary learning experiences</h2>
+    <p>Notera is designed around two applications that share perception, knowledge, and memory layers but serve different study modes.</p>
+    <h3>A. AI Educational Video Studio</h3>
+    <p class="notera-pipeline">Study materials → content understanding → lesson structure → storyboard → visual explanations → animations &amp; diagrams → AI narration → educational video</p>
+    <p><span class="cap cap-planned">Planned</span> capabilities include uploading PDFs and notes, organizing chapters, generating storyboards, visual equation walkthroughs, synchronized narration, and exporting revision-ready videos. This is a <strong>future product direction</strong>, not a shipped studio pipeline.</p>
+    <h3>B. Interactive AI professor</h3>
+    <p><span class="cap cap-implemented">Implemented</span> on top of the lesson tutor and lecture experience:</p>
+    <ul>
+      <li>Structured, section-aware AI-led lectures with navigation.</li>
+      <li>Real-time questions and pauses without losing session state.</li>
+      <li>Evidence-grounded answers with citations back to the lesson.</li>
+      <li>Adaptive teaching informed by available practice and review signals.</li>
+      <li>Persistent lecture sessions across pause, resume, and completion.</li>
+    </ul>
+    <p><span class="cap cap-planned">Planned</span> richer visual teaching (diagrams drawn live, multimodal demonstrations) and fully multimodal interaction beyond the current text-and-transcript foundation.</p>
+  </section>
+
+  <section class="notera-section" id="example">
+    <h2>Example — learning neural networks</h2>
+    <p>The following walkthrough illustrates the <em>target</em> end-to-end experience when a student uploads a PDF chapter on neural networks. Each step is labeled by implementation status.</p>
+    <ol class="notera-step-list">
+      <li><span class="cap cap-progress">In progress</span><span>Process the PDF with OCR and layout understanding, extract text, figures, and equations with provenance.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>For video or audio lessons: identify topics such as neurons, weights, biases, activations, loss, and backpropagation via lesson-understanding orchestration.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>Organize concepts and relationships in the Personal Knowledge Graph with aliases and cross-links.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>Generate structured progressive notes grounded in evidence from the lesson.</span></li>
+      <li><span class="cap cap-planned">Planned</span><span>Produce an educational video with diagrams and visual demonstrations of forward pass and backpropagation.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>Start an interactive AI lecture using the existing tutor: section-by-section teaching with citations.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>Answer follow-up questions; simplify or deepen explanations on request.</span></li>
+      <li><span class="cap cap-implemented">Implemented</span><span>Use practice and revision signals to highlight concepts that may need more attention.</span></li>
+      <li><span class="cap cap-progress">In progress</span><span>Personalize subsequent sessions from accumulated learning state and validated retrieval quality.</span></li>
+    </ol>
+  </section>
+
+  <section class="notera-section" id="architecture">
+    <h2>System architecture</h2>
+    <p>The engine is organized as a pipeline from raw inputs to personalized learning experiences. Predictive JEPA research sits alongside memory and learning but does not feed unverified latents into the knowledge graph as facts.</p>
+    <figure class="notera-figure">
+      <img src="../assets/img/research/notera-personal-intelligence/architecture.svg" alt="Diagram of Notera pipeline from multimodal inputs through perception, understanding, knowledge graph, memory, dual learning experiences, to personalized learning" width="560" height="1180" loading="lazy" decoding="async">
+      <figcaption>Proposed architecture: shared intelligence core with two experience layers. Dashed research paths (JEPA) are not production knowledge sources.</figcaption>
+    </figure>
+  </section>
+
+  <section class="notera-section" id="implementation">
+    <h2>Current implementation status</h2>
+    <p>An honest account of progress matters more than a visionary deck. Status labels are used consistently throughout this article.</p>
+    <ul class="notera-legend" aria-label="Capability status legend">
+      <li><span class="cap cap-implemented">Implemented</span> shipped in the app or engine</li>
+      <li><span class="cap cap-progress">In progress</span> active engineering or validation</li>
+      <li><span class="cap cap-planned">Planned</span> research or future product work</li>
+    </ul>
+
+    <h3><span class="cap cap-implemented">Implemented</span> foundations</h3>
+    <h4>Content capture and processing</h4>
+    <ul>
+      <li>Browser-based lesson capture workflows</li>
+      <li>Audio-share and video-upload alternatives</li>
+      <li>Speech transcription with timestamped learning content</li>
+      <li>Progressive lesson notes</li>
+      <li>Evidence- and provenance-aware processing contracts</li>
+    </ul>
+    <h4>Lesson understanding</h4>
+    <ul>
+      <li>Structured lesson-understanding orchestration</li>
+      <li>Concepts, topics, and claims extraction foundations</li>
+      <li>Engine HTTP integration and incremental lesson understanding</li>
+    </ul>
+    <h4>Knowledge and memory</h4>
+    <ul>
+      <li>Personal Knowledge Graph with concepts, aliases, and relationships</li>
+      <li>User review and acceptance workflows</li>
+      <li>Contextual knowledge retrieval</li>
+      <li>Learning-state integration with practice and revision signals</li>
+    </ul>
+    <h4>Interactive teaching</h4>
+    <ul>
+      <li>Lesson-based AI tutor with evidence-grounded answers and transcript citations</li>
+      <li>Section-aware, cross-section, and lesson-wide retrieval</li>
+      <li>Adaptive teaching approaches informed by available learning signals</li>
+      <li>Interactive lecture sessions with section navigation, Q&amp;A, pause, resume, completion, and persistence</li>
+    </ul>
+    <p>These areas have automated test coverage and selected authenticated browser and live-provider validation. That does not imply full production scalability, consistent live model quality, or validated learning outcomes at scale.</p>
+
+    <h3><span class="cap cap-progress">In progress</span> / validation</h3>
+    <h4>Real-world multimodal evaluation</h4>
+    <ul>
+      <li>Licensed educational media acquisition</li>
+      <li>Human annotation and adjudication pipelines</li>
+      <li>OCR and VLM model validation</li>
+      <li>Visual and audio alignment evaluation</li>
+      <li>Real-world lesson-understanding benchmarks</li>
+    </ul>
+    <p>M13.4 evaluation infrastructure exists in the engine, but real-world activation remains blocked until licensed media, accepted annotations, and verified model artifacts are in place.</p>
+    <h4>Predictive learning research</h4>
+    <ul>
+      <li>JEPA architecture exploration</li>
+      <li>Multimodal latent representation design</li>
+      <li>Context and target encoder design and predictive objectives</li>
+    </ul>
+    <p>No trained JEPA model is deployed in production.</p>
+    <h4>Tutor quality</h4>
+    <ul>
+      <li>Live answer quality evaluation</li>
+      <li>Retrieval and evidence precision</li>
+      <li>Whole-lesson understanding benchmarks</li>
+      <li>Further real-world validation</li>
+    </ul>
+
+    <h3><span class="cap cap-planned">Planned</span> / future research</h3>
+    <ul>
+      <li>Comprehensive PDF and textbook understanding</li>
+      <li>Advanced handwritten mathematical understanding</li>
+      <li>Fully multimodal visual teaching</li>
+      <li>Educational video generation, storyboarding, animation, and synchronized AI narration</li>
+      <li>Visual interactive AI professor</li>
+      <li>JEPA-based predictive learning models in production paths</li>
+      <li>Long-term personalized learning intelligence and knowledge-gap prediction</li>
+      <li>Advanced learner-specific teaching strategies with outcome evaluation</li>
+    </ul>
+  </section>
+
+  <section class="notera-section" id="challenges">
+    <h2>Research challenges and open questions</h2>
+    <ol>
+      <li>How can multimodal AI understand educational information reliably across noisy real-world captures?</li>
+      <li>How can visual and audio evidence be aligned accurately enough for trustworthy citations?</li>
+      <li>How can hallucinations be prevented in educational explanations without blocking helpful synthesis?</li>
+      <li>How can evidence attribution remain trustworthy as models and sources change?</li>
+      <li>How can a system distinguish understanding from memorization or pattern matching?</li>
+      <li>How should long-term learning memory be maintained, pruned, and corrected?</li>
+      <li>Can JEPA-based representations improve temporal and conceptual understanding of lectures?</li>
+      <li>How can generated educational videos preserve technical accuracy and notation?</li>
+      <li>How should a personal AI professor evaluate whether a learner understands a concept?</li>
+      <li>How can personalized teaching improve measurable learning outcomes?</li>
+      <li>How can the full stack run efficiently on accessible hardware and inference budgets?</li>
+    </ol>
+    <p>None of these are treated as solved in the current system; they guide experimentation and evaluation design.</p>
+  </section>
+
+  <section class="notera-section" id="roadmap">
+    <h2>Research and product roadmap</h2>
+    <p>The milestones below are a <strong>proposed roadmap</strong>, not a claim that each track is complete.</p>
+    <div class="notera-roadmap">
+      <article>
+        <h3><span class="cap cap-progress">In progress</span> M13 — Intelligence Engine</h3>
+        <p>Multimodal lesson understanding, real-world evaluation, OCR and VLM integration, and JEPA predictive learning research.</p>
+      </article>
+      <article>
+        <h3><span class="cap cap-implemented">Implemented</span> M14 — Interactive Learning</h3>
+        <p>Lesson tutor, adaptive teaching signals, interactive AI lectures, evidence-grounded retrieval, and long-term learning context foundations.</p>
+      </article>
+      <article>
+        <h3><span class="cap cap-planned">Planned</span> M15 — AI Educational Video Studio</h3>
+        <p>Study material ingestion, lesson and storyboard generation, visual explanations, diagram and animation generation, narration sync, and video production.</p>
+      </article>
+      <article>
+        <h3><span class="cap cap-planned">Planned</span> M16 — Personal Learning Intelligence</h3>
+        <p>Learner knowledge model, durable memory, knowledge-gap identification, revision recommendations, personalized paths, and teaching adapted to demonstrated progress.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="notera-section" id="conclusion">
+    <h2>Long-term vision</h2>
+    <p>Notera aims to evolve beyond a note-taking application, summarizer, or generic educational chatbot. The broader ambition is a <strong>Personal Intelligence Engine for Learning</strong>: a system that understands what people study, connects what they know, remembers their learning journey, identifies what they still need, and teaches through personalized experiences.</p>
+    <p>The goal is to move from passive consumption toward active, continuous, and personalized understanding.</p>
+    <p class="notera-pipeline" style="text-align:center">Perception → Understanding → Knowledge → Memory → Learning → Personal Intelligence</p>
+    <blockquote class="notera-callout" style="border-left-color:var(--forest);margin-top:1.25rem">
+      <strong>Core idea:</strong> Notera AI transforms information into understanding, and understanding into knowledge.
+    </blockquote>
+  </section>
+</div>

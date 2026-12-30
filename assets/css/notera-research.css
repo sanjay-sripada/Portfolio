@@ -1,0 +1,252 @@
+/* Notera AI — Personal Intelligence for Learning research article */
+body.notera-research {
+  --research-col: min(52rem, calc(100% - 2.5rem));
+  --notera-rule: var(--sand);
+  --notera-accent: var(--forest);
+}
+
+.notera-research-head {
+  margin-bottom: 0.25rem;
+}
+
+.notera-research-head h1 {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 2.55rem);
+  color: var(--ink);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.notera-research-subtitle {
+  margin: 0.35rem 0 0.85rem;
+  font-family: "Fraunces", serif;
+  font-weight: 500;
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  color: var(--forest);
+  line-height: 1.2;
+}
+
+.notera-jump {
+  position: sticky;
+  top: 3.15rem;
+  z-index: 4;
+  margin: 0 0 1.5rem;
+  padding: 0.65rem 0 0.75rem;
+  background: rgba(246, 241, 232, 0.96);
+  border-bottom: 1px solid var(--notera-rule);
+  backdrop-filter: blur(6px);
+}
+
+.notera-jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notera-jump a {
+  font-size: 0.8rem;
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+}
+
+.notera-jump a:hover,
+.notera-jump a:focus-visible {
+  color: var(--notera-accent);
+  border-bottom-color: var(--gold);
+}
+
+.notera-section {
+  padding: 2.25rem 0;
+  border-top: 1px solid var(--notera-rule);
+  scroll-margin-top: 5.5rem;
+}
+
+.notera-section:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.notera-section h2 {
+  margin: 0 0 0.85rem;
+  font-family: "Fraunces", serif;
+  font-weight: 500;
+  font-size: clamp(1.55rem, 3.5vw, 2rem);
+  color: var(--forest);
+}
+
+.notera-section h3 {
+  margin: 1.35rem 0 0.4rem;
+  font-family: "Fraunces", serif;
+  font-weight: 500;
+  font-size: 1.15rem;
+  color: var(--forest);
+}
+
+.notera-section h4 {
+  margin: 1rem 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.notera-section p,
+.notera-section li {
+  color: var(--muted);
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+
+.notera-section ul,
+.notera-section ol {
+  margin: 0.5rem 0 1rem;
+  padding-left: 1.35rem;
+}
+
+.notera-section li + li {
+  margin-top: 0.35rem;
+}
+
+.notera-callout {
+  margin: 1.25rem 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--gold);
+  background: rgba(255, 255, 255, 0.45);
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.notera-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.cap {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.cap-implemented {
+  border-color: var(--forest);
+  color: var(--forest);
+  background: #e8f0ec;
+}
+
+.cap-progress {
+  border-color: #8ab4a8;
+  color: #2d5a4a;
+  background: #f0f6f3;
+}
+
+.cap-planned {
+  border-color: #c9b896;
+  color: #6b5d4a;
+  background: #faf6ef;
+}
+
+.notera-step-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.notera-step-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 0.75rem;
+  align-items: start;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--notera-rule);
+}
+
+.notera-step-list li:last-child {
+  border-bottom: 0;
+}
+
+.notera-figure {
+  margin: 1.5rem 0 1.75rem;
+}
+
+.notera-figure img,
+.notera-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+  border: 1px solid var(--sand);
+  background: var(--paper);
+}
+
+.notera-figure figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--muted);
+  text-align: center;
+  max-width: 36rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.notera-roadmap {
+  margin: 1rem 0;
+}
+
+.notera-roadmap article {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--notera-rule);
+}
+
+.notera-roadmap article:last-child {
+  border-bottom: 0;
+}
+
+.notera-roadmap h3 {
+  margin-top: 0;
+}
+
+.notera-roadmap .cap {
+  margin-right: 0.35rem;
+}
+
+.notera-pipeline {
+  font-family: "Sora", system-ui, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink);
+  background: #f3eadc;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.notera-research-link {
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+}
+
+.notera-research-link a {
+  color: var(--forest);
+  font-weight: 500;
+}
